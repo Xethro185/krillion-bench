@@ -6,6 +6,8 @@ Can a model avoid giving the answer everyone else gives?
 
 Krillion Bench has a model play a whole dive by itself in a real Chrome window, under the same clock as human players. We record what it typed, how long each answer took and what the run cost.
 
+The bench was built and run by the team behind [StateSync](https://statesync.net), whose browser tools the models used.
+
 [Watch nine models play the same dive](media/nine-models.mp4) (62 s, sped up).
 
 ## Results: dive #130, 22 Nov 2026
@@ -49,11 +51,11 @@ We also ran six of the models on dive #130 with the browser tool their agent shi
 
 ![Cost per game, StateSync against each agent's own browser tool](media/own-tools-cost.png)
 
-Scores were similar. One game of each model cost $1.04 through StateSync and $2.11 through the agents' own tools. GPT-6.2 Sol scored higher with its own tool (545 against 445 and 495). Details: [own browser tools](results/2026-11-22-dive-130-own-browser-tools/README.md).
+Scores were similar. One game of each model cost $1.04 through StateSync and $2.11 through the agents' own tools. The comparison is uneven: StateSync's figures are the mean of two runs in a clean Chrome profile, the own-tool figures are one run each in the user's own Chrome. GPT-6.2 Sol scored higher with its own tool (545 against 445 and 495). Details: [own browser tools](results/2026-11-22-dive-130-own-browser-tools/README.md).
 
 ## Earlier dive: #129, 21 Nov 2026
 
-Seven runs, one per model, on a different set of prompts. Opus 5.5 and GPT-6.1 Terra tied on 560. Scores from different dives can't be compared with each other. [Results](results/2026-11-21-dive-129/RESULTS.md).
+Seven runs on a different set of prompts: one per model, plus a second GPT-6.2 Sol run (both are reported). Opus 5.5 and GPT-6.1 Terra tied on 560. Scores from different dives can't be compared with each other. [Results](results/2026-11-21-dive-129/RESULTS.md).
 
 ## Run it yourself
 
@@ -83,14 +85,14 @@ Play one run, then measure it:
 
 ```
 cd harness
-python krillion.py --model claude-haiku-5-5 --effort high --out runs/2026-12-03 --box 100 50 1296 1000
-python krillion.py --harness codex --model gpt-6.2-sol --effort high --out runs/2026-12-03 --box 100 50 1296 1000
+python krillion.py --model claude-haiku-5-5 --effort high --out runs/2026-12-03
+python krillion.py --harness codex --model gpt-6.2-sol --effort high --out runs/2026-12-03
 
 python analyse.py runs/2026-12-03/haiku-5-5-high
 python vidtimes.py runs/2026-12-03/haiku-5-5-high
 ```
 
-`--box` is where the Chrome window is placed and recorded (x, y, width, height). Keep it 1296 by 1000 and fully on one screen. Add `--nvenc` to record on an NVIDIA GPU.
+`--box` is where the Chrome window is placed and recorded (x, y, width, height; default `100 50 1296 1000`). Keep it 1296 by 1000 and fully on one screen. Add `--nvenc` to record on an NVIDIA GPU.
 
 Each run folder gets the agent's raw output (`raw.jsonl`), the browser tools' trace, the recording (`screen.mp4`), `run.json` (cost, turns, final report) and `timing.json` (each prompt's answer and timings).
 
@@ -103,16 +105,16 @@ python aggregate.py runs/2026-12-03 runs/2026-12-03-r2
 
 Codex does not report a dollar cost, so `analyse.py` prices GPT runs from their token counts. Add any new model's list prices to `PRICES` in `analyse.py`.
 
-Other harness options: `--harness cic` runs Claude Code with Claude in Chrome instead of StateSync, `--harness opencode` runs OpenCode, and `--harness manual` only records while you drive an agent yourself (create a `STOP` file in the run folder to end it). `--archive N` plays past dive N from the archive.
+Other harness options: `--harness cic` runs Claude Code with Claude in Chrome instead of StateSync, `--harness codex-chrome` runs Codex with its Chrome plugin, `--harness opencode` runs OpenCode, and `--harness manual` only records while you drive an agent yourself (create a `STOP` file in the run folder to end it). `--archive N` plays past dive N from the archive.
 
 ## Layout
 
 - `PROMPT.md`: the exact task given to every model.
 - `METHODOLOGY.md`: how runs were set up, scored and costed, and what the results can't tell you.
 - `harness/`: the runner and analysis scripts.
-- `results/`: per-run timing, cost, the model's final report and a still of its end screen, for every scored run.
+- `results/`: per-run timing, cost, the model's final report and a crop of its end screen, for every scored run.
 - `media/`: the charts and the video.
 
 ## License
 
-MIT. Krillion is a separate game and is not affiliated with this project.
+MIT for the code and data. The end-screen crops show Krillion's game screen and are included only as evidence of each score. Krillion is a separate game and is not affiliated with this project.

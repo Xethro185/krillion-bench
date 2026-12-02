@@ -180,7 +180,7 @@ def run(args):
 
     window = None
     if args.harness in ("cic", "codex-chrome", "manual") and not args.no_record:
-        # The user's own Chrome: the Krillion window they placed on the second monitor is the one recorded.
+        # The user's own Chrome: the one Krillion window placed inside --box is the one recorded.
         on_second = [h for h in chrome_windows() if rect(h)[0] >= x - 400 and "Krillion" in window_title(h)]
         if len(on_second) != 1:
             raise SystemExit(f"expected one Chrome window on the second monitor, found {len(on_second)}")
@@ -245,7 +245,7 @@ def main():
     p.add_argument("--model", required=True)
     p.add_argument("--effort", default="high")
     p.add_argument("--out", type=Path, required=True)
-    p.add_argument("--box", type=int, nargs=4, default=[2232, 176, 1296, 1000], help="window x y w h; keep 1296x1000, vidtimes.py looks for the game's button at a fixed spot in it")
+    p.add_argument("--box", type=int, nargs=4, default=[100, 50, 1296, 1000], help="window x y w h; keep 1296x1000, vidtimes.py looks for the game's button at a fixed spot in it")
     p.add_argument("--budget", default="8")
     p.add_argument("--timeout", type=int, default=1200)
     args = p.parse_args()
