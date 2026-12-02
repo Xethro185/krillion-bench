@@ -1,0 +1,204 @@
+{
+ "harness": "codex",
+ "model": "gpt-6.2-sol",
+ "effort": "high",
+ "cost_usd": 0.1303,
+ "turns": 13,
+ "wall_s": 166.3,
+ "tool_calls": 12,
+ "thinking_total_s": 0,
+ "prompts": [
+  {
+   "n": 1,
+   "question": "Name a car brand",
+   "seen_video_s": 20.51,
+   "answer": "Daihatsu",
+   "model_s": 6.62,
+   "thinking_s": 0,
+   "entered_s": 10.66,
+   "entered_video_s": 31.16,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Daihatsu",
+     "issued_s": 6.62,
+     "entered_s": 10.66,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 19.7,
+   "page_submitted_s": 30.4,
+   "page_time_used_s": 10.7,
+   "seen_after_clock_s": 0.8
+  },
+  {
+   "n": 2,
+   "question": "Name a book series (1,000+ Goodreads ratings on any one book)",
+   "seen_video_s": 42.7,
+   "answer": "The Chronicles of Prydain",
+   "model_s": 3.92,
+   "thinking_s": 0,
+   "entered_s": 8.73,
+   "entered_video_s": 51.43,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "The Chronicles of Prydain",
+     "issued_s": 3.92,
+     "entered_s": 8.73,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 44.2,
+   "page_submitted_s": 50.8,
+   "page_time_used_s": 6.6,
+   "seen_after_clock_s": -1.5
+  },
+  {
+   "n": 3,
+   "question": "Name an area in an airport",
+   "seen_video_s": 61.42,
+   "answer": "Baggage sorting area",
+   "model_s": 5.39,
+   "thinking_s": 0,
+   "entered_s": 19.25,
+   "entered_video_s": 80.66,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Baggage sorting area",
+     "issued_s": 5.39,
+     "entered_s": 19.25,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 62.2,
+   "page_submitted_s": 87.2,
+   "page_time_used_s": 25.0,
+   "seen_after_clock_s": -0.8
+  },
+  {
+   "n": 4,
+   "question": "Name a weapon you throw or a weapon that launches a projectile (no guns)",
+   "seen_video_s": 95.17,
+   "answer": "Atlatl",
+   "model_s": 6.36,
+   "thinking_s": 0,
+   "entered_s": 17.84,
+   "entered_video_s": 113.01,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Atlatl",
+     "issued_s": 6.36,
+     "entered_s": 17.84,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 96.0,
+   "page_submitted_s": 104.7,
+   "page_time_used_s": 8.7,
+   "seen_after_clock_s": -0.8
+  },
+  {
+   "n": 5,
+   "question": "Name a restaurant chain where you build your own bowl",
+   "seen_video_s": 113.01,
+   "answer": "Genghis Grill",
+   "model_s": 2.48,
+   "thinking_s": 0,
+   "entered_s": 13.35,
+   "entered_video_s": 126.36,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Genghis Grill",
+     "issued_s": 2.48,
+     "entered_s": 13.35,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 113.8,
+   "page_submitted_s": 118.5,
+   "page_time_used_s": 4.7,
+   "seen_after_clock_s": -0.8
+  },
+  {
+   "n": 6,
+   "question": "Name a chronic medical condition",
+   "seen_video_s": 126.36,
+   "answer": "Myasthenia gravis",
+   "model_s": 4.46,
+   "thinking_s": 0,
+   "entered_s": 15.85,
+   "entered_video_s": 142.21,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Myasthenia gravis",
+     "issued_s": 4.46,
+     "entered_s": 15.85,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 127.1,
+   "page_submitted_s": 134.0,
+   "page_time_used_s": 6.9,
+   "seen_after_clock_s": -0.7
+  },
+  {
+   "n": 7,
+   "question": "Name a part of the field or court in basketball, soccer, American football, cricket, or rugby",
+   "seen_video_s": 142.21,
+   "answer": "Long leg",
+   "model_s": 6.45,
+   "thinking_s": 0,
+   "entered_s": 20.48,
+   "entered_video_s": 162.69,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Long leg",
+     "issued_s": 6.45,
+     "entered_s": 20.48,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 143.0,
+   "page_submitted_s": 151.6,
+   "page_time_used_s": 8.6,
+   "seen_after_clock_s": -0.8
+  }
+ ],
+ "final": "Completed Krillion Daily Dive #130. All seven answers scored, reaching **4,450 m** with **445 points** and beating **96% of today\u2019s players**.",
+ "page_answer_box_spans": [
+  [
+   19.7,
+   30.4
+  ],
+  [
+   44.2,
+   50.8
+  ],
+  [
+   62.2,
+   87.2
+  ],
+  [
+   96.0,
+   104.7
+  ],
+  [
+   113.8,
+   118.5
+  ],
+  [
+   127.1,
+   134.0
+  ],
+  [
+   143.0,
+   151.6
+  ]
+ ]
+}

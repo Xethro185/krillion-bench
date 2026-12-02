@@ -1,0 +1,204 @@
+{
+ "harness": "codex",
+ "model": "gpt-6.1-terra",
+ "effort": "high",
+ "cost_usd": 0.0499,
+ "turns": 18,
+ "wall_s": 174.8,
+ "tool_calls": 17,
+ "thinking_total_s": 0,
+ "prompts": [
+  {
+   "n": 1,
+   "question": "Name the capital city of any country",
+   "seen_video_s": 22.82,
+   "answer": "Ngerulmud",
+   "model_s": 2.46,
+   "thinking_s": 0,
+   "entered_s": 8.31,
+   "entered_video_s": 31.13,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Ngerulmud",
+     "issued_s": 2.46,
+     "entered_s": 8.31,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 19.4,
+   "page_submitted_s": 28.6,
+   "page_time_used_s": 9.2,
+   "seen_after_clock_s": 3.4
+  },
+  {
+   "n": 2,
+   "question": "Name a rom-com movie (1000+ IMDb votes)",
+   "seen_video_s": 47.02,
+   "answer": "Crossing Delancey",
+   "model_s": 3.07,
+   "thinking_s": 0,
+   "entered_s": 13.84,
+   "entered_video_s": 60.86,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Crossing Delancey",
+     "issued_s": 3.07,
+     "entered_s": 13.84,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 47.7,
+   "page_submitted_s": 53.1,
+   "page_time_used_s": 5.4,
+   "seen_after_clock_s": -0.7
+  },
+  {
+   "n": 3,
+   "question": "Name a one-word animal that starts with \u201cch\u201d or \u201csh\u201d",
+   "seen_video_s": 67.06,
+   "answer": "Chiru",
+   "model_s": 2.69,
+   "thinking_s": 0,
+   "entered_s": 15.35,
+   "entered_video_s": 82.41,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Chiru",
+     "issued_s": 2.69,
+     "entered_s": 15.35,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 69.4,
+   "page_submitted_s": 73.3,
+   "page_time_used_s": 3.9,
+   "seen_after_clock_s": -2.3
+  },
+  {
+   "n": 4,
+   "question": "Name something used to scoop",
+   "seen_video_s": 87.87,
+   "answer": "Melon baller",
+   "model_s": 3.38,
+   "thinking_s": 0,
+   "entered_s": 13.85,
+   "entered_video_s": 101.72,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Melon baller",
+     "issued_s": 3.38,
+     "entered_s": 13.85,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 90.2,
+   "page_submitted_s": 94.1,
+   "page_time_used_s": 3.9,
+   "seen_after_clock_s": -2.3
+  },
+  {
+   "n": 5,
+   "question": "Name a fish (non-extinct)",
+   "seen_video_s": 107.62,
+   "answer": "Barreleye",
+   "model_s": 2.66,
+   "thinking_s": 0,
+   "entered_s": 12.95,
+   "entered_video_s": 120.57,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Barreleye",
+     "issued_s": 2.66,
+     "entered_s": 12.95,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 109.9,
+   "page_submitted_s": 112.8,
+   "page_time_used_s": 2.9,
+   "seen_after_clock_s": -2.3
+  },
+  {
+   "n": 6,
+   "question": "Name a battle royale video game (no browser-only games)",
+   "seen_video_s": 126.5,
+   "answer": "The Culling 2",
+   "model_s": 3.7,
+   "thinking_s": 0,
+   "entered_s": 15.81,
+   "entered_video_s": 142.31,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "The Culling 2",
+     "issued_s": 3.7,
+     "entered_s": 15.81,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 128.8,
+   "page_submitted_s": 133.1,
+   "page_time_used_s": 4.3,
+   "seen_after_clock_s": -2.3
+  },
+  {
+   "n": 7,
+   "question": "Name a sport or game that\u2019s played with multiple balls at a time",
+   "seen_video_s": 147.99,
+   "answer": "Carpet bowls",
+   "model_s": 4.33,
+   "thinking_s": 0,
+   "entered_s": 14.67,
+   "entered_video_s": 162.65,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Carpet bowls",
+     "issued_s": 4.33,
+     "entered_s": 14.67,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 150.3,
+   "page_submitted_s": 154.9,
+   "page_time_used_s": 4.6,
+   "seen_after_clock_s": -2.3
+  }
+ ],
+ "final": "Completed today\u2019s dive: **560 points**, reaching **5,600 m**. The game ranked the result above **99.61%** of today\u2019s players. All seven answers were accepted.",
+ "page_answer_box_spans": [
+  [
+   19.4,
+   28.6
+  ],
+  [
+   47.7,
+   53.1
+  ],
+  [
+   69.4,
+   73.3
+  ],
+  [
+   90.2,
+   94.1
+  ],
+  [
+   109.9,
+   112.8
+  ],
+  [
+   128.8,
+   133.1
+  ],
+  [
+   150.3,
+   154.9
+  ]
+ ]
+}

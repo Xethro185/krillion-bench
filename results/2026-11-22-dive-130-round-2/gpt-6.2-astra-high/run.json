@@ -1,0 +1,19 @@
+{
+ "harness": "codex",
+ "model": "gpt-6.2-astra",
+ "effort": "high",
+ "cost_usd": 0.4255,
+ "turns": 15,
+ "subtype": null,
+ "duration_ms": null,
+ "final": "Completed Krillion Daily Dive #130 with **570/700 points**, reaching **5,700 m** and beating **99.71% of today’s players**.\n\nSix of seven answers earned *Deep Cut*. The rarest was *The Books of the Raksura*, chosen by just 86 other players.",
+ "usage": {
+  "input_tokens": 390915,
+  "cached_input_tokens": 361984,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 1232,
+  "reasoning_output_tokens": 0
+ },
+ "modelUsage": null,
+ "wall_s": 154.8
+}

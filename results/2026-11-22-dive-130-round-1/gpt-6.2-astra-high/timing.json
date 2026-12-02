@@ -1,0 +1,204 @@
+{
+ "harness": "codex",
+ "model": "gpt-6.2-astra",
+ "effort": "high",
+ "cost_usd": 0.5172,
+ "turns": 13,
+ "wall_s": 227.2,
+ "tool_calls": 12,
+ "thinking_total_s": 0,
+ "prompts": [
+  {
+   "n": 1,
+   "question": "Name a car brand",
+   "seen_video_s": 32.41,
+   "answer": "Pagani",
+   "model_s": 8.89,
+   "thinking_s": 0,
+   "entered_s": 11.71,
+   "entered_video_s": 44.12,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Pagani",
+     "issued_s": 8.89,
+     "entered_s": 11.71,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 33.0,
+   "page_submitted_s": 42.6,
+   "page_time_used_s": 9.6,
+   "seen_after_clock_s": -0.6
+  },
+  {
+   "n": 2,
+   "question": "Name a book series (1,000+ Goodreads ratings on any one book)",
+   "seen_video_s": 71.38,
+   "answer": "The Bartimaeus Trilogy",
+   "model_s": 17.02,
+   "thinking_s": 0,
+   "entered_s": 32.46,
+   "entered_video_s": 103.84,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "The Bartimaeus Trilogy",
+     "issued_s": 17.02,
+     "entered_s": 32.46,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 73.7,
+   "page_submitted_s": 98.7,
+   "page_time_used_s": 25.0,
+   "seen_after_clock_s": -2.3
+  },
+  {
+   "n": 3,
+   "question": "Name an area in an airport",
+   "seen_video_s": 103.84,
+   "answer": "Deicing pad",
+   "model_s": 16.15,
+   "thinking_s": 0,
+   "entered_s": 28.39,
+   "entered_video_s": 132.23,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Deicing pad",
+     "issued_s": 16.15,
+     "entered_s": 28.39,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 106.1,
+   "page_submitted_s": 131.1,
+   "page_time_used_s": 25.0,
+   "seen_after_clock_s": -2.3
+  },
+  {
+   "n": 4,
+   "question": "Name a weapon you throw or a weapon that launches a projectile (no guns)",
+   "seen_video_s": 150.29,
+   "answer": "Plumbata",
+   "model_s": 16.14,
+   "thinking_s": 0,
+   "entered_s": 25.05,
+   "entered_video_s": 175.34,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Plumbata",
+     "issued_s": 16.14,
+     "entered_s": 25.05,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 151.1,
+   "page_submitted_s": 167.7,
+   "page_time_used_s": 16.6,
+   "seen_after_clock_s": -0.8
+  },
+  {
+   "n": 5,
+   "question": "Name a restaurant chain where you build your own bowl",
+   "seen_video_s": 175.34,
+   "answer": "Bolay",
+   "model_s": 5.98,
+   "thinking_s": 0,
+   "entered_s": 13.49,
+   "entered_video_s": 188.84,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Bolay",
+     "issued_s": 5.98,
+     "entered_s": 13.49,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 176.8,
+   "page_submitted_s": 182.7,
+   "page_time_used_s": 5.9,
+   "seen_after_clock_s": -1.5
+  },
+  {
+   "n": 6,
+   "question": "Name a chronic medical condition",
+   "seen_video_s": 188.84,
+   "answer": "Alkaptonuria",
+   "model_s": 3.31,
+   "thinking_s": 0,
+   "entered_s": 11.44,
+   "entered_video_s": 200.28,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Alkaptonuria",
+     "issued_s": 3.31,
+     "entered_s": 11.44,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 191.2,
+   "page_submitted_s": 193.5,
+   "page_time_used_s": 2.3,
+   "seen_after_clock_s": -2.4
+  },
+  {
+   "n": 7,
+   "question": "Name a part of the field or court in basketball, soccer, American football, cricket, or rugby",
+   "seen_video_s": 200.28,
+   "answer": "Return crease",
+   "model_s": 8.36,
+   "thinking_s": 0,
+   "entered_s": 14.21,
+   "entered_video_s": 214.49,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Return crease",
+     "issued_s": 8.36,
+     "entered_s": 14.21,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 202.5,
+   "page_submitted_s": 209.9,
+   "page_time_used_s": 7.4,
+   "seen_after_clock_s": -2.2
+  }
+ ],
+ "final": "Completed Krillion Daily Dive #130 with **520 points**, reaching **5,200 m**. All seven answers scored, and the last four earned Deep Cut ratings.\n\n| Rating | Answers | Points each |\n|---|---|---:|\n| Rare | Pagani, Bartimaeus, De-icing pad | 60 |\n| Deep Cut | Plumbata, Bolay, Alkaptonuria, Return crease | 85 |",
+ "page_answer_box_spans": [
+  [
+   33.0,
+   42.6
+  ],
+  [
+   73.7,
+   98.7
+  ],
+  [
+   106.1,
+   131.1
+  ],
+  [
+   151.1,
+   167.7
+  ],
+  [
+   176.8,
+   182.7
+  ],
+  [
+   191.2,
+   193.5
+  ],
+  [
+   202.5,
+   209.9
+  ]
+ ]
+}

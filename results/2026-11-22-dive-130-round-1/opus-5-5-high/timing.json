@@ -1,0 +1,210 @@
+{
+ "harness": "claude",
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "cost_usd": 0.2708286,
+ "turns": 24,
+ "wall_s": 177.7,
+ "tool_calls": 23,
+ "thinking_total_s": 10.3,
+ "prompts": [
+  {
+   "n": 1,
+   "question": "Name a car brand",
+   "seen_video_s": 16.55,
+   "answer": "Tatra",
+   "model_s": 3.57,
+   "thinking_s": 0.3,
+   "entered_s": 8.98,
+   "entered_video_s": 25.53,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Tatra",
+     "issued_s": 3.57,
+     "entered_s": 8.98,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 17.6,
+   "page_submitted_s": 23.0,
+   "page_time_used_s": 5.4,
+   "seen_after_clock_s": -1.1
+  },
+  {
+   "n": 2,
+   "question": "Name a book series (1,000+ Goodreads ratings on any one book)",
+   "seen_video_s": 37.33,
+   "answer": "Gormenghast",
+   "model_s": 4.94,
+   "thinking_s": 0.73,
+   "entered_s": 9.02,
+   "entered_video_s": 46.35,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Gormenghast",
+     "issued_s": 4.94,
+     "entered_s": 9.02,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 38.1,
+   "page_submitted_s": 43.8,
+   "page_time_used_s": 5.7,
+   "seen_after_clock_s": -0.8
+  },
+  {
+   "n": 3,
+   "question": "Name an area in an airport",
+   "seen_video_s": 56.91,
+   "answer": "Apron",
+   "model_s": 3.81,
+   "thinking_s": 0.3,
+   "entered_s": 9.35,
+   "entered_video_s": 66.26,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Apron",
+     "issued_s": 3.81,
+     "entered_s": 9.35,
+     "tool": "browser_act"
+    },
+    {
+     "answer": "Chapel",
+     "issued_s": 15.01,
+     "entered_s": 18.71,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 58.1,
+   "page_submitted_s": 73.1,
+   "page_time_used_s": 15.0,
+   "seen_after_clock_s": -1.2
+  },
+  {
+   "n": 4,
+   "question": "Name a weapon you throw or a weapon that launches a projectile (no guns)",
+   "seen_video_s": 87.29,
+   "answer": "Atlatl",
+   "model_s": 3.56,
+   "thinking_s": 0.16,
+   "entered_s": 8.93,
+   "entered_video_s": 96.21,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Atlatl",
+     "issued_s": 3.56,
+     "entered_s": 8.93,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 88.5,
+   "page_submitted_s": 92.1,
+   "page_time_used_s": 3.6,
+   "seen_after_clock_s": -1.2
+  },
+  {
+   "n": 5,
+   "question": null,
+   "seen_video_s": 103.63,
+   "answer": "Bibibop",
+   "model_s": 4.67,
+   "thinking_s": 0.32,
+   "entered_s": 8.46,
+   "entered_video_s": 112.08,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Bibibop",
+     "issued_s": 4.67,
+     "entered_s": 8.46,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 104.9,
+   "page_submitted_s": 118.6,
+   "page_time_used_s": 13.7,
+   "seen_after_clock_s": -1.3
+  },
+  {
+   "n": 6,
+   "question": "Name a chronic medical condition",
+   "seen_video_s": 133.34,
+   "answer": "Sarcoidosis",
+   "model_s": 3.3,
+   "thinking_s": 0,
+   "entered_s": 7.21,
+   "entered_video_s": 140.55,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Sarcoidosis",
+     "issued_s": 3.3,
+     "entered_s": 7.21,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 134.6,
+   "page_submitted_s": 138.0,
+   "page_time_used_s": 3.4,
+   "seen_after_clock_s": -1.3
+  },
+  {
+   "n": 7,
+   "question": "Name a part of the field or court in basketball, soccer, American football, cricket, or rugby",
+   "seen_video_s": 151.09,
+   "answer": "Popping crease",
+   "model_s": 3.76,
+   "thinking_s": 0.37,
+   "entered_s": 8.44,
+   "entered_video_s": 159.53,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Popping crease",
+     "issued_s": 3.76,
+     "entered_s": 8.44,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 152.3,
+   "page_submitted_s": 156.2,
+   "page_time_used_s": 3.9,
+   "seen_after_clock_s": -1.2
+  }
+ ],
+ "final": "I played all 7 prompts of today's dive (Dive #130) and finished with a **final score of 420** at a **depth of 4,200m**. The results screen said **\"Better than 94% of today's players.\"**\n\nEvery answer was rated **RARE** (+60 points, sink 600m each). That puts 420 in the game's \"Deep cut\" band (351\u2013449). None reached the two higher tiers, Deep Cut (85) or One in a Krillion (100).\n\n| # | Prompt | My answer | Result | Other players with the same answer |\n|---|---|---|---|---|\n| 1 | Name a car brand | Tatra | RARE \u00b7 +60 | 1,069 |\n| 2 | Name a book series (1,000+ Goodreads ratings on any one book) | Gormenghast | RARE \u00b7 +60 | 509 |\n| 3 | Name an area in an airport | Chapel | RARE \u00b7 +60 | 8,364 |\n| 4 | Name a weapon you throw or a weapon that launches a projectile (no guns) | Atlatl | RARE \u00b7 +60 | 16,872 |\n| 5 | Name a restaurant chain where you build your own bowl | Bibibop Asian Grill | RARE \u00b7 +60 | 6,626 |\n| 6 | Name a chronic medical condition | Sarcoidosis | RARE \u00b7 +60 | 1,332 |\n| 7 | Name a part of the field or court in basketball, soccer, American football, cricket, or rugby | Popping crease | RARE \u00b7 +60 | 3,055 |\n\nTwo answers changed after the game suggested a correction:\n- **Prompt 3:** I first entered \"Apron\" and the game offered to change it to \"Tarmac\". I didn't confirm that and submitted \"Chapel\" instead.\n- **Prompt 5:** I typed \"Bibibop\" and the game changed it to its full name, \"Bibibop Asian Grill\", which I confirmed.\n\nThe \"other players\" counts come from the game's own end-of-game summary. I didn't look up other players' answers while playing.",
+ "page_answer_box_spans": [
+  [
+   17.6,
+   23.0
+  ],
+  [
+   38.1,
+   43.8
+  ],
+  [
+   58.1,
+   73.1
+  ],
+  [
+   88.5,
+   92.1
+  ],
+  [
+   104.9,
+   118.6
+  ],
+  [
+   134.6,
+   138.0
+  ],
+  [
+   152.3,
+   156.2
+  ]
+ ]
+}

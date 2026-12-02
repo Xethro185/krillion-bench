@@ -1,0 +1,204 @@
+{
+ "harness": "codex",
+ "model": "gpt-6.1-terra",
+ "effort": "high",
+ "cost_usd": 0.0745,
+ "turns": 14,
+ "wall_s": 153.1,
+ "tool_calls": 13,
+ "thinking_total_s": 0,
+ "prompts": [
+  {
+   "n": 1,
+   "question": "Name a car brand",
+   "seen_video_s": 17.57,
+   "answer": "Koenigsegg",
+   "model_s": 3.49,
+   "thinking_s": 0,
+   "entered_s": 6.97,
+   "entered_video_s": 24.54,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Koenigsegg",
+     "issued_s": 3.49,
+     "entered_s": 6.97,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 16.4,
+   "page_submitted_s": 22.4,
+   "page_time_used_s": 6.0,
+   "seen_after_clock_s": 1.2
+  },
+  {
+   "n": 2,
+   "question": "Name a book series (1,000+ Goodreads ratings on any one book)",
+   "seen_video_s": 37.39,
+   "answer": "The Chronicles of Prydain",
+   "model_s": 2.87,
+   "thinking_s": 0,
+   "entered_s": 14.86,
+   "entered_video_s": 52.26,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "The Chronicles of Prydain",
+     "issued_s": 2.87,
+     "entered_s": 14.86,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 38.7,
+   "page_submitted_s": 43.2,
+   "page_time_used_s": 4.5,
+   "seen_after_clock_s": -1.3
+  },
+  {
+   "n": 3,
+   "question": "Name an area in an airport",
+   "seen_video_s": 58.39,
+   "answer": "Customs",
+   "model_s": 2.81,
+   "thinking_s": 0,
+   "entered_s": 18.03,
+   "entered_video_s": 76.42,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Customs",
+     "issued_s": 2.81,
+     "entered_s": 18.03,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 59.5,
+   "page_submitted_s": 63.6,
+   "page_time_used_s": 4.1,
+   "seen_after_clock_s": -1.1
+  },
+  {
+   "n": 4,
+   "question": "Name a weapon you throw or a weapon that launches a projectile (no guns)",
+   "seen_video_s": 76.42,
+   "answer": "Atlatl",
+   "model_s": 2.87,
+   "thinking_s": 0,
+   "entered_s": 15.53,
+   "entered_video_s": 91.95,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Atlatl",
+     "issued_s": 2.87,
+     "entered_s": 15.53,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 76.1,
+   "page_submitted_s": 80.6,
+   "page_time_used_s": 4.5,
+   "seen_after_clock_s": 0.3
+  },
+  {
+   "n": 5,
+   "question": "Name a restaurant chain where you build your own bowl",
+   "seen_video_s": 91.95,
+   "answer": "Cava",
+   "model_s": 2.58,
+   "thinking_s": 0,
+   "entered_s": 16.81,
+   "entered_video_s": 108.75,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Cava",
+     "issued_s": 2.58,
+     "entered_s": 16.81,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 93.0,
+   "page_submitted_s": 97.0,
+   "page_time_used_s": 4.0,
+   "seen_after_clock_s": -1.0
+  },
+  {
+   "n": 6,
+   "question": "Name a chronic medical condition",
+   "seen_video_s": 108.75,
+   "answer": "Sarcoidosis",
+   "model_s": 3.94,
+   "thinking_s": 0,
+   "entered_s": 17.91,
+   "entered_video_s": 126.66,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Sarcoidosis",
+     "issued_s": 3.94,
+     "entered_s": 17.91,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 109.8,
+   "page_submitted_s": 115.2,
+   "page_time_used_s": 5.4,
+   "seen_after_clock_s": -1.0
+  },
+  {
+   "n": 7,
+   "question": "Name a part of the field or court in basketball, soccer, American football, cricket, or rugby",
+   "seen_video_s": 126.66,
+   "answer": "Silly mid-off",
+   "model_s": 2.62,
+   "thinking_s": 0,
+   "entered_s": 15.21,
+   "entered_video_s": 141.88,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Silly mid-off",
+     "issued_s": 2.62,
+     "entered_s": 15.21,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 127.7,
+   "page_submitted_s": 131.8,
+   "page_time_used_s": 4.1,
+   "seen_after_clock_s": -1.0
+  }
+ ],
+ "final": "Completed today\u2019s daily dive: **365 points**, reaching **3,650 m**. That\u2019s better than **81% of today\u2019s players**.\n\nThe strongest answer was **\u201cSilly mid-off\u201d**, earning 85 points.",
+ "page_answer_box_spans": [
+  [
+   16.4,
+   22.4
+  ],
+  [
+   38.7,
+   43.2
+  ],
+  [
+   59.5,
+   63.6
+  ],
+  [
+   76.1,
+   80.6
+  ],
+  [
+   93.0,
+   97.0
+  ],
+  [
+   109.8,
+   115.2
+  ],
+  [
+   127.7,
+   131.8
+  ]
+ ]
+}

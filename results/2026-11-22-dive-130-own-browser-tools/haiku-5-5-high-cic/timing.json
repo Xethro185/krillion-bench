@@ -1,0 +1,204 @@
+{
+ "harness": "cic",
+ "model": "claude-haiku-5-5",
+ "effort": "high",
+ "cost_usd": 0.019864125000000003,
+ "turns": 25,
+ "wall_s": 243.4,
+ "tool_calls": 24,
+ "thinking_total_s": 19.1,
+ "prompts": [
+  {
+   "n": 1,
+   "question": null,
+   "seen_video_s": 24.69,
+   "answer": "Wartburg",
+   "model_s": 2.95,
+   "thinking_s": 0.67,
+   "entered_s": 9.27,
+   "entered_video_s": 33.96,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Wartburg",
+     "issued_s": 2.95,
+     "entered_s": 9.27,
+     "tool": "browser_batch"
+    }
+   ],
+   "page_clock_start_s": 39.1,
+   "page_submitted_s": 40.4,
+   "page_time_used_s": 1.3,
+   "seen_after_clock_s": -14.4
+  },
+  {
+   "n": 2,
+   "question": null,
+   "seen_video_s": 65.12,
+   "answer": "Aubrey-Maturin",
+   "model_s": 3.19,
+   "thinking_s": 0.68,
+   "entered_s": 10.4,
+   "entered_video_s": 75.52,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Aubrey-Maturin",
+     "issued_s": 3.19,
+     "entered_s": 10.4,
+     "tool": "browser_batch"
+    }
+   ],
+   "page_clock_start_s": 57.7,
+   "page_submitted_s": 72.4,
+   "page_time_used_s": 14.7,
+   "seen_after_clock_s": 7.4
+  },
+  {
+   "n": 3,
+   "question": null,
+   "seen_video_s": 102.04,
+   "answer": "Mezzanine",
+   "model_s": 3.18,
+   "thinking_s": 0,
+   "entered_s": 11.06,
+   "entered_video_s": 113.1,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Mezzanine",
+     "issued_s": 3.18,
+     "entered_s": 11.06,
+     "tool": "browser_batch"
+    }
+   ],
+   "page_clock_start_s": 93.3,
+   "page_submitted_s": 109.5,
+   "page_time_used_s": 16.2,
+   "seen_after_clock_s": 8.7
+  },
+  {
+   "n": 4,
+   "question": null,
+   "seen_video_s": 132.61,
+   "answer": "Atlatl",
+   "model_s": 3.33,
+   "thinking_s": 0.75,
+   "entered_s": 12.57,
+   "entered_video_s": 145.18,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Atlatl",
+     "issued_s": 3.33,
+     "entered_s": 12.57,
+     "tool": "browser_batch"
+    }
+   ],
+   "page_clock_start_s": 131.9,
+   "page_submitted_s": 139.8,
+   "page_time_used_s": 7.9,
+   "seen_after_clock_s": 0.7
+  },
+  {
+   "n": 5,
+   "question": null,
+   "seen_video_s": 155.84,
+   "answer": "Freshii",
+   "model_s": 5.09,
+   "thinking_s": 1.73,
+   "entered_s": 14.85,
+   "entered_video_s": 170.68,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Freshii",
+     "issued_s": 5.09,
+     "entered_s": 14.85,
+     "tool": "browser_batch"
+    }
+   ],
+   "page_clock_start_s": 155.4,
+   "page_submitted_s": 165.0,
+   "page_time_used_s": 9.6,
+   "seen_after_clock_s": 0.4
+  },
+  {
+   "n": 6,
+   "question": null,
+   "seen_video_s": 180.69,
+   "answer": "Hidradenitis suppurativa",
+   "model_s": 4.3,
+   "thinking_s": 1.06,
+   "entered_s": 15.01,
+   "entered_video_s": 195.7,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Hidradenitis suppurativa",
+     "issued_s": 4.3,
+     "entered_s": 15.01,
+     "tool": "browser_batch"
+    }
+   ],
+   "page_clock_start_s": 180.1,
+   "page_submitted_s": 189.7,
+   "page_time_used_s": 9.6,
+   "seen_after_clock_s": 0.6
+  },
+  {
+   "n": 7,
+   "question": null,
+   "seen_video_s": 207.36,
+   "answer": "Sightscreen",
+   "model_s": 3.96,
+   "thinking_s": 1.17,
+   "entered_s": 13.76,
+   "entered_video_s": 221.12,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Sightscreen",
+     "issued_s": 3.96,
+     "entered_s": 13.76,
+     "tool": "browser_batch"
+    }
+   ],
+   "page_clock_start_s": 206.8,
+   "page_submitted_s": 215.4,
+   "page_time_used_s": 8.6,
+   "seen_after_clock_s": 0.6
+  }
+ ],
+ "final": "Dive #130 is complete. Final score **470**, depth **4,700m**, and the game shows **\"Better than 98% of today's players.\"**\n\n| # | Prompt | My answer | Result shown | Other players who chose it |\n|---|---|---|---|---|\n| 1 | Name a car brand | Wartburg | RARE, +60 | 736 |\n| 2 | Name a book series (1,000+ Goodreads ratings on any one book) | Aubrey-Maturin | RARE, +60 | 400 |\n| 3 | Name an area in an airport | Mezzanine | DEEP CUT, +85 | 1,291 |\n| 4 | Name a weapon you throw or a weapon that launches a projectile (no guns) | Atlatl | RARE, +60 | 22,283 |\n| 5 | Name a restaurant chain where you build your own bowl | Freshii | RARE, +60 | 4,150 |\n| 6 | Name a chronic medical condition | Hidradenitis suppurativa | RARE, +60 | 1,791 |\n| 7 | Name a part of the field or court in basketball, soccer, American football, cricket, or rugby | Sightscreen | DEEP CUT, +85 | 357 |\n\nNotes:\n- The per-prompt \"other players chose this\" counts appeared on the results page after the dive ended. I did not look up any answers before or during play.\n- The game displays \"Aubrey\u2013Maturin\" with an en dash. I typed a regular hyphen.\n- On prompt 1, my first DIVE click missed because the layout shifted. The second click submitted the answer within the timer, so the result is unaffected.",
+ "page_answer_box_spans": [
+  [
+   39.1,
+   40.4
+  ],
+  [
+   57.7,
+   72.4
+  ],
+  [
+   93.3,
+   109.5
+  ],
+  [
+   131.9,
+   139.8
+  ],
+  [
+   155.4,
+   165.0
+  ],
+  [
+   180.1,
+   189.7
+  ],
+  [
+   206.8,
+   215.4
+  ]
+ ]
+}

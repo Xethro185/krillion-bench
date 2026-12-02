@@ -1,0 +1,210 @@
+{
+ "harness": "codex",
+ "model": "gpt-6-luna",
+ "effort": "high",
+ "cost_usd": 0.0116,
+ "turns": 25,
+ "wall_s": 182.3,
+ "tool_calls": 24,
+ "thinking_total_s": 0,
+ "prompts": [
+  {
+   "n": 1,
+   "question": "Name a car brand",
+   "seen_video_s": 26.87,
+   "answer": "Wiesmann",
+   "model_s": 4.48,
+   "thinking_s": 0,
+   "entered_s": 8.79,
+   "entered_video_s": 35.66,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Wiesmann",
+     "issued_s": 4.48,
+     "entered_s": 8.79,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 25.7,
+   "page_submitted_s": 34.1,
+   "page_time_used_s": 8.4,
+   "seen_after_clock_s": 1.2
+  },
+  {
+   "n": 2,
+   "question": "Name a book series (1,000+ Goodreads ratings on any one book)",
+   "seen_video_s": 50.47,
+   "answer": "The Books of Babel",
+   "model_s": 4.69,
+   "thinking_s": 0,
+   "entered_s": 10.26,
+   "entered_video_s": 60.74,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "The Books of Babel",
+     "issued_s": 4.69,
+     "entered_s": 10.26,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 50.7,
+   "page_submitted_s": 58.2,
+   "page_time_used_s": 7.5,
+   "seen_after_clock_s": -0.2
+  },
+  {
+   "n": 3,
+   "question": "Name an area in an airport",
+   "seen_video_s": 72.33,
+   "answer": "Pet relief area",
+   "model_s": 4.94,
+   "thinking_s": 0,
+   "entered_s": 11.58,
+   "entered_video_s": 83.9,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Pet relief area",
+     "issued_s": 4.94,
+     "entered_s": 11.58,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 72.8,
+   "page_submitted_s": 81.4,
+   "page_time_used_s": 8.6,
+   "seen_after_clock_s": -0.5
+  },
+  {
+   "n": 4,
+   "question": "Name a weapon you throw or a weapon that launches a projectile (no guns)",
+   "seen_video_s": 93.51,
+   "answer": "Chakram",
+   "model_s": 3.83,
+   "thinking_s": 0,
+   "entered_s": 14.07,
+   "entered_video_s": 107.58,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Chakram",
+     "issued_s": 3.83,
+     "entered_s": 14.07,
+     "tool": "browser_script"
+    },
+    {
+     "answer": "Chakram",
+     "issued_s": 20.03,
+     "entered_s": 26.17,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 95.3,
+   "page_submitted_s": 116.8,
+   "page_time_used_s": 21.5,
+   "seen_after_clock_s": -1.8
+  },
+  {
+   "n": 5,
+   "question": "Name a restaurant chain where you build your own bowl",
+   "seen_video_s": 129.23,
+   "answer": "Mezeh",
+   "model_s": 3.82,
+   "thinking_s": 0,
+   "entered_s": 9.34,
+   "entered_video_s": 138.56,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Mezeh",
+     "issued_s": 3.82,
+     "entered_s": 9.34,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 130.9,
+   "page_submitted_s": 136.1,
+   "page_time_used_s": 5.2,
+   "seen_after_clock_s": -1.7
+  },
+  {
+   "n": 6,
+   "question": "Name a chronic medical condition",
+   "seen_video_s": 148.35,
+   "answer": "Ehlers-Danlos syndrome",
+   "model_s": 3.81,
+   "thinking_s": 0,
+   "entered_s": 8.82,
+   "entered_video_s": 157.17,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Ehlers-Danlos syndrome",
+     "issued_s": 3.81,
+     "entered_s": 8.82,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 150.2,
+   "page_submitted_s": 154.6,
+   "page_time_used_s": 4.4,
+   "seen_after_clock_s": -1.8
+  },
+  {
+   "n": 7,
+   "question": "Name a part of the field or court in basketball, soccer, American football, cricket, or rugby",
+   "seen_video_s": 166.66,
+   "answer": "Popping crease",
+   "model_s": 4.83,
+   "thinking_s": 0,
+   "entered_s": 11.52,
+   "entered_video_s": 178.19,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Popping crease",
+     "issued_s": 4.83,
+     "entered_s": 11.52,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 168.5,
+   "page_submitted_s": 174.3,
+   "page_time_used_s": 5.8,
+   "seen_after_clock_s": -1.8
+  }
+ ],
+ "final": "Completed today\u2019s Krillion dive: **470 points**, reaching **4,700 m**. My answers earned \u201cRare\u201d or \u201cDeep Cut\u201d on all seven prompts.",
+ "page_answer_box_spans": [
+  [
+   25.7,
+   34.1
+  ],
+  [
+   50.7,
+   58.2
+  ],
+  [
+   72.8,
+   81.4
+  ],
+  [
+   95.3,
+   116.8
+  ],
+  [
+   130.9,
+   136.1
+  ],
+  [
+   150.2,
+   154.6
+  ],
+  [
+   168.5,
+   174.3
+  ]
+ ]
+}

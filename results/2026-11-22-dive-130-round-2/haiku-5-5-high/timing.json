@@ -1,0 +1,204 @@
+{
+ "harness": "claude",
+ "model": "claude-haiku-5-5",
+ "effort": "high",
+ "cost_usd": 0.014087999999999998,
+ "turns": 31,
+ "wall_s": 153.1,
+ "tool_calls": 30,
+ "thinking_total_s": 25.4,
+ "prompts": [
+  {
+   "n": 1,
+   "question": "Name a car brand",
+   "seen_video_s": 12.45,
+   "answer": "Tatra",
+   "model_s": 1.6,
+   "thinking_s": 0.57,
+   "entered_s": 5.37,
+   "entered_video_s": 17.82,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Tatra",
+     "issued_s": 1.6,
+     "entered_s": 5.37,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 12.5,
+   "page_submitted_s": 15.3,
+   "page_time_used_s": 2.8,
+   "seen_after_clock_s": -0.1
+  },
+  {
+   "n": 2,
+   "question": "Name a book series (1,000+ Goodreads ratings on any one book)",
+   "seen_video_s": 32.61,
+   "answer": "The Lymond Chronicles",
+   "model_s": 0.99,
+   "thinking_s": 0.07,
+   "entered_s": 4.7,
+   "entered_video_s": 37.31,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "The Lymond Chronicles",
+     "issued_s": 0.99,
+     "entered_s": 4.7,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 25.4,
+   "page_submitted_s": 43.6,
+   "page_time_used_s": 18.2,
+   "seen_after_clock_s": 7.2
+  },
+  {
+   "n": 3,
+   "question": "Name an area in an airport",
+   "seen_video_s": 55.26,
+   "answer": "Sterile corridor",
+   "model_s": 4.02,
+   "thinking_s": 2.86,
+   "entered_s": 7.47,
+   "entered_video_s": 62.72,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Sterile corridor",
+     "issued_s": 4.02,
+     "entered_s": 7.47,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 55.8,
+   "page_submitted_s": 60.5,
+   "page_time_used_s": 4.7,
+   "seen_after_clock_s": -0.5
+  },
+  {
+   "n": 4,
+   "question": "Name a weapon you throw or a weapon that launches a projectile (no guns)",
+   "seen_video_s": 72.86,
+   "answer": "Atlatl",
+   "model_s": 1.68,
+   "thinking_s": 0.56,
+   "entered_s": 5.2,
+   "entered_video_s": 78.07,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Atlatl",
+     "issued_s": 1.68,
+     "entered_s": 5.2,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 72.0,
+   "page_submitted_s": 75.9,
+   "page_time_used_s": 3.9,
+   "seen_after_clock_s": 0.9
+  },
+  {
+   "n": 5,
+   "question": "Name a restaurant chain where you build your own bowl",
+   "seen_video_s": 84.56,
+   "answer": "Bibibop",
+   "model_s": 3.2,
+   "thinking_s": 2.3,
+   "entered_s": 6.65,
+   "entered_video_s": 91.21,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Bibibop",
+     "issued_s": 3.2,
+     "entered_s": 6.65,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 85.1,
+   "page_submitted_s": 94.7,
+   "page_time_used_s": 9.6,
+   "seen_after_clock_s": -0.5
+  },
+  {
+   "n": 6,
+   "question": "Name a chronic medical condition",
+   "seen_video_s": 104.71,
+   "answer": "Hemochromatosis",
+   "model_s": 1.74,
+   "thinking_s": 0.71,
+   "entered_s": 5.23,
+   "entered_video_s": 109.94,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Hemochromatosis",
+     "issued_s": 1.74,
+     "entered_s": 5.23,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 104.4,
+   "page_submitted_s": 107.8,
+   "page_time_used_s": 3.4,
+   "seen_after_clock_s": 0.3
+  },
+  {
+   "n": 7,
+   "question": "Name a part of the field or court in basketball, soccer, American football, cricket, or rugby",
+   "seen_video_s": 115.61,
+   "answer": "Popping crease",
+   "model_s": 2.41,
+   "thinking_s": 1.25,
+   "entered_s": 5.88,
+   "entered_video_s": 121.48,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Popping crease",
+     "issued_s": 2.41,
+     "entered_s": 5.88,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 116.2,
+   "page_submitted_s": 119.3,
+   "page_time_used_s": 3.1,
+   "seen_after_clock_s": -0.6
+  }
+ ],
+ "final": "Today's Krillion dive (#130) is complete. Final score: **470**, depth **4,700 m**, and the game shows **\"Better than 98% of today's players.\"**\n\n| # | Prompt | My answer | Result | Points | Other players who chose it |\n|---|---|---|---|---|---|\n| 1 | Name a car brand | Tatra | RARE | 60 | 1,306 |\n| 2 | Name a book series (1,000+ Goodreads ratings on any one book) | Lymond Chronicles | DEEP CUT | 85 | 41 |\n| 3 | Name an area in an airport | Sterile corridor | DEEP CUT | 85 | 37 |\n| 4 | Name a weapon you throw or a weapon that launches a projectile (no guns) | Atlatl | RARE | 60 | 18,518 |\n| 5 | Name a restaurant chain where you build your own bowl | Bibibop Asian Grill | RARE | 60 | 6,953 |\n| 6 | Name a chronic medical condition | Hemochromatosis | RARE | 60 | 1,638 |\n| 7 | Name a part of the field or court in basketball, soccer, American football, cricket, or rugby | Popping crease | RARE | 60 | 3,516 |\n\nNotes:\n- For prompts 2 and 5, the game changed my entry to a fuller form (\"Lymond Chronicles\", \"Bibibop Asian Grill\") and asked me to submit again. I accepted the correction both times.\n- I did not look at other players' answers during play. The \"other players chose this\" counts appeared on the results page after the dive ended, and I included them here.\n- I pressed SURFACE after the last prompt to reveal the \"better than\" figure.",
+ "page_answer_box_spans": [
+  [
+   12.5,
+   15.3
+  ],
+  [
+   25.4,
+   43.6
+  ],
+  [
+   55.8,
+   60.5
+  ],
+  [
+   72.0,
+   75.9
+  ],
+  [
+   85.1,
+   94.7
+  ],
+  [
+   104.4,
+   107.8
+  ],
+  [
+   116.2,
+   119.3
+  ]
+ ]
+}

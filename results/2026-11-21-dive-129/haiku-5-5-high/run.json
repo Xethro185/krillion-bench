@@ -1,0 +1,63 @@
+{
+ "harness": null,
+ "model": "claude-haiku-5-5",
+ "effort": "high",
+ "cost_usd": 0.014910760000000004,
+ "turns": 24,
+ "subtype": "success",
+ "duration_ms": 144637,
+ "final": "The dive is complete. Final score **485**, depth **4,850m**, and the result screen says **\"Better than 98% of today's players\"** (Dive #129).\n\n| # | Prompt | My answer | Result shown |\n|---|---|---|---|\n| 1 | Name the capital city of any country | Ngerulmud | ONE IN A KRILLION, +100 pts |\n| 2 | Name a rom-com movie (1000+ IMDb votes) | Forces of Nature | DEEP CUT, +60 pts |\n| 3 | Name a one-word animal that starts with \"ch\" or \"sh\" | Chuckwalla | DEEP CUT, +85 pts |\n| 4 | Name something used to scoop | Skimmer | DEEP CUT, +60 pts |\n| 5 | Name a fish (non-extinct) | Arapaima | RARE, +60 pts |\n| 6 | Name a battle royale video game (no browser-only games) | Ring of Elysium | RARE, +60 pts |\n| 7 | Name a sport or game played with multiple balls at a time | Pachinko | RARE, +60 pts |\n\nNotes:\n- **Prompt 5:** I typed \"Pirarucu\", and the game auto-corrected it to \"Arapaima\". I submitted the corrected spelling rather than trying a different fish, so that answer is the common name for the fish.\n- **Other players' counts:** The results page lists how many other players gave each answer (for example, 68 for Forces of Nature and 9,299 for Pachinko). It showed these only after the dive, and I did not check any answers before submitting. The page doesn't say exactly what these counts measure, so I haven't drawn conclusions from them.",
+ "usage": {
+  "input_tokens": 46,
+  "cache_creation_input_tokens": 36965,
+  "cache_read_input_tokens": 512721,
+  "output_tokens": 8977,
+  "output_tokens_details": {
+   "thinking_tokens": 5864
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 8931,
+   "ephemeral_5m_input_tokens": 28034
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1412,
+    "cache_read_input_tokens": 35203,
+    "cache_creation_input_tokens": 1762,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 1762,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-haiku-5-5": {
+   "inputTokens": 46,
+   "outputTokens": 8977,
+   "cacheReadInputTokens": 512721,
+   "cacheCreationInputTokens": 36965,
+   "webSearchRequests": 0,
+   "costUSD": 0.014910760000000004,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 5864,
+   "cacheCreationEphemeral5mInputTokens": 28034,
+   "cacheCreationEphemeral1hInputTokens": 8931,
+   "canonicalModel": "claude-haiku-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "wall_s": 147.2
+}

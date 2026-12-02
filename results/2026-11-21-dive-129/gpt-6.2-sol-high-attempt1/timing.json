@@ -1,0 +1,204 @@
+{
+ "harness": "codex",
+ "model": "gpt-6.2-sol",
+ "effort": "high",
+ "cost_usd": 0.1688,
+ "turns": 14,
+ "wall_s": 170.1,
+ "tool_calls": 13,
+ "thinking_total_s": 0,
+ "prompts": [
+  {
+   "n": 1,
+   "question": "Name the capital city of any country",
+   "seen_video_s": 22.29,
+   "answer": "Ngerulmud",
+   "model_s": 6.51,
+   "thinking_s": 0,
+   "entered_s": 10.51,
+   "entered_video_s": 32.8,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Ngerulmud",
+     "issued_s": 6.51,
+     "entered_s": 10.51,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 21.4,
+   "page_submitted_s": 32.1,
+   "page_time_used_s": 10.7,
+   "seen_after_clock_s": 0.9
+  },
+  {
+   "n": 2,
+   "question": "Name a rom-com movie (1000+ IMDb votes)",
+   "seen_video_s": 46.02,
+   "answer": "The Baxter",
+   "model_s": 5.84,
+   "thinking_s": 0,
+   "entered_s": 15.64,
+   "entered_video_s": 61.66,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "The Baxter",
+     "issued_s": 5.84,
+     "entered_s": 15.64,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 48.3,
+   "page_submitted_s": 54.6,
+   "page_time_used_s": 6.3,
+   "seen_after_clock_s": -2.3
+  },
+  {
+   "n": 3,
+   "question": "Name a one-word animal that starts with \u201cch\u201d or \u201csh\u201d",
+   "seen_video_s": 61.66,
+   "answer": "chachalaca",
+   "model_s": 6.78,
+   "thinking_s": 0,
+   "entered_s": 17.67,
+   "entered_video_s": 79.33,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "chachalaca",
+     "issued_s": 6.78,
+     "entered_s": 17.67,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 64.0,
+   "page_submitted_s": 71.1,
+   "page_time_used_s": 7.1,
+   "seen_after_clock_s": -2.3
+  },
+  {
+   "n": 4,
+   "question": "Name something used to scoop",
+   "seen_video_s": 79.33,
+   "answer": "Clamshell dredge bucket",
+   "model_s": 4.73,
+   "thinking_s": 0,
+   "entered_s": 17.94,
+   "entered_video_s": 97.27,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Clamshell dredge bucket",
+     "issued_s": 4.73,
+     "entered_s": 17.94,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 80.0,
+   "page_submitted_s": 105.1,
+   "page_time_used_s": 25.1,
+   "seen_after_clock_s": -0.7
+  },
+  {
+   "n": 5,
+   "question": "Name a fish (non-extinct)",
+   "seen_video_s": 111.47,
+   "answer": "Oarfish",
+   "model_s": 9.13,
+   "thinking_s": 0,
+   "entered_s": 17.7,
+   "entered_video_s": 129.18,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Oarfish",
+     "issued_s": 9.13,
+     "entered_s": 17.7,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 113.3,
+   "page_submitted_s": 123.2,
+   "page_time_used_s": 9.9,
+   "seen_after_clock_s": -1.8
+  },
+  {
+   "n": 6,
+   "question": "Name a battle royale video game (no browser-only games)",
+   "seen_video_s": 129.18,
+   "answer": "Radical Heights",
+   "model_s": 3.93,
+   "thinking_s": 0,
+   "entered_s": 14.23,
+   "entered_video_s": 143.4,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Radical Heights",
+     "issued_s": 3.93,
+     "entered_s": 14.23,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 131.5,
+   "page_submitted_s": 136.1,
+   "page_time_used_s": 4.6,
+   "seen_after_clock_s": -2.3
+  },
+  {
+   "n": 7,
+   "question": "Name a sport or game that\u2019s played with multiple balls at a time",
+   "seen_video_s": 143.4,
+   "answer": "Three-cushion billiards",
+   "model_s": 5.08,
+   "thinking_s": 0,
+   "entered_s": 15.08,
+   "entered_video_s": 158.48,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Three-cushion billiards",
+     "issued_s": 5.08,
+     "entered_s": 15.08,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 145.7,
+   "page_submitted_s": 151.3,
+   "page_time_used_s": 5.6,
+   "seen_after_clock_s": -2.3
+  }
+ ],
+ "final": "Completed today\u2019s [Krillion daily dive](https://krillion.io/) with **500 points** and a final depth of **5,000 m**. Six of seven answers scored. The game rejected my answer for something used to scoop.",
+ "page_answer_box_spans": [
+  [
+   21.4,
+   32.1
+  ],
+  [
+   48.3,
+   54.6
+  ],
+  [
+   64.0,
+   71.1
+  ],
+  [
+   80.0,
+   105.1
+  ],
+  [
+   113.3,
+   123.2
+  ],
+  [
+   131.5,
+   136.1
+  ],
+  [
+   145.7,
+   151.3
+  ]
+ ]
+}

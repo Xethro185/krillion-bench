@@ -1,0 +1,19 @@
+{
+ "harness": "codex",
+ "model": "gpt-6-luna",
+ "effort": "high",
+ "cost_usd": 0.0109,
+ "turns": 26,
+ "subtype": null,
+ "duration_ms": null,
+ "final": "Completed today’s dive: 7 prompts, **4,200 m**, **420 points**. The game marked every submitted answer Rare.",
+ "usage": {
+  "input_tokens": 690105,
+  "cached_input_tokens": 662016,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 3041,
+  "reasoning_output_tokens": 1359
+ },
+ "modelUsage": null,
+ "wall_s": 189.0
+}

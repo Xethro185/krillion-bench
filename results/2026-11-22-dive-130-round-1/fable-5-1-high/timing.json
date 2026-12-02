@@ -1,0 +1,204 @@
+{
+ "harness": "claude",
+ "model": "claude-fable-5-1",
+ "effort": "high",
+ "cost_usd": 0.524503,
+ "turns": 21,
+ "wall_s": 168.8,
+ "tool_calls": 20,
+ "thinking_total_s": 2.4,
+ "prompts": [
+  {
+   "n": 1,
+   "question": "Name a car brand",
+   "seen_video_s": 23.8,
+   "answer": "Koenigsegg",
+   "model_s": 2.09,
+   "thinking_s": 0,
+   "entered_s": 5.85,
+   "entered_video_s": 29.65,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Koenigsegg",
+     "issued_s": 2.09,
+     "entered_s": 5.85,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 24.2,
+   "page_submitted_s": 27.1,
+   "page_time_used_s": 2.9,
+   "seen_after_clock_s": -0.4
+  },
+  {
+   "n": 2,
+   "question": "Name a book series (1,000+ Goodreads ratings on any one book)",
+   "seen_video_s": 41.57,
+   "answer": "The Belgariad",
+   "model_s": 2.92,
+   "thinking_s": 0,
+   "entered_s": 10.74,
+   "entered_video_s": 52.31,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "The Belgariad",
+     "issued_s": 2.92,
+     "entered_s": 10.74,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 42.4,
+   "page_submitted_s": 60.7,
+   "page_time_used_s": 18.3,
+   "seen_after_clock_s": -0.8
+  },
+  {
+   "n": 3,
+   "question": null,
+   "seen_video_s": 73.83,
+   "answer": "Customs",
+   "model_s": 2.45,
+   "thinking_s": 0,
+   "entered_s": 8.67,
+   "entered_video_s": 82.5,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Customs",
+     "issued_s": 2.45,
+     "entered_s": 8.67,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 73.7,
+   "page_submitted_s": 77.6,
+   "page_time_used_s": 3.9,
+   "seen_after_clock_s": 0.1
+  },
+  {
+   "n": 4,
+   "question": null,
+   "seen_video_s": 91.5,
+   "answer": "Atlatl",
+   "model_s": 2.15,
+   "thinking_s": 0,
+   "entered_s": 8.35,
+   "entered_video_s": 99.86,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Atlatl",
+     "issued_s": 2.15,
+     "entered_s": 8.35,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 89.7,
+   "page_submitted_s": 94.8,
+   "page_time_used_s": 5.1,
+   "seen_after_clock_s": 1.8
+  },
+  {
+   "n": 5,
+   "question": null,
+   "seen_video_s": 109.01,
+   "answer": "Cava",
+   "model_s": 2.57,
+   "thinking_s": 0,
+   "entered_s": 8.79,
+   "entered_video_s": 117.8,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Cava",
+     "issued_s": 2.57,
+     "entered_s": 8.79,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 107.1,
+   "page_submitted_s": 112.8,
+   "page_time_used_s": 5.7,
+   "seen_after_clock_s": 1.9
+  },
+  {
+   "n": 6,
+   "question": null,
+   "seen_video_s": 123.9,
+   "answer": "Sarcoidosis",
+   "model_s": 2.23,
+   "thinking_s": 0,
+   "entered_s": 9.29,
+   "entered_video_s": 133.19,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Sarcoidosis",
+     "issued_s": 2.23,
+     "entered_s": 9.29,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 124.7,
+   "page_submitted_s": 127.4,
+   "page_time_used_s": 2.7,
+   "seen_after_clock_s": -0.8
+  },
+  {
+   "n": 7,
+   "question": null,
+   "seen_video_s": 139.51,
+   "answer": "Popping crease",
+   "model_s": 2.42,
+   "thinking_s": 0,
+   "entered_s": 10.34,
+   "entered_video_s": 149.85,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Popping crease",
+     "issued_s": 2.42,
+     "entered_s": 10.34,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 140.4,
+   "page_submitted_s": 143.3,
+   "page_time_used_s": 2.9,
+   "seen_after_clock_s": -0.9
+  }
+ ],
+ "final": "Dive #130 is complete. All 7 answers were accepted and the game rated the run as \"Rare. Below the thermocline.\"\n\n**Final result**\n\n| Metric | Value |\n|---|---|\n| Score | 340 |\n| Depth | 3,400m |\n| Comparison | Better than 72% of today's players |\n| Bearing tier | Rare (251\u2013350) |\n\n**Prompts, answers, and results**\n\n1. **Name a car brand.** Koenigsegg. RARE, +60 points, sank 600m. 40,873 other players chose it.\n2. **Name a book series (1,000+ Goodreads ratings on any one book).** The Belgariad, auto-corrected to \"Belgariad\" and confirmed. RARE, +60, 600m. 662 others chose it.\n3. **Name an area in an airport.** Customs. SCHOOLER, +30, 300m. 9,702 others chose it.\n4. **Name a weapon you throw or that launches a projectile (no guns).** Atlatl. RARE, +60, 600m. 16,635 others chose it.\n5. **Name a restaurant chain where you build your own bowl.** Cava. PLANKTON, +10, 100m. 69,076 others chose it, the most common answer of my run.\n6. **Name a chronic medical condition.** Sarcoidosis. RARE, +60, 600m. 1,306 others chose it.\n7. **Name a part of the field or court in basketball, soccer, American football, cricket, or rugby.** Popping crease. RARE, +60, 600m. 2,987 others chose it.\n\nThe weak spots were Customs and Cava. Rare tier appears to cap at 60 points per prompt, so the \"Deep cut\" bracket would have needed an even more obscure pick on those two. Logbook now shows streak 1, played 1, average and best 340. The next dive opens in about 18 hours.",
+ "page_answer_box_spans": [
+  [
+   24.2,
+   27.1
+  ],
+  [
+   42.4,
+   60.7
+  ],
+  [
+   73.7,
+   77.6
+  ],
+  [
+   89.7,
+   94.8
+  ],
+  [
+   107.1,
+   112.8
+  ],
+  [
+   124.7,
+   127.4
+  ],
+  [
+   140.4,
+   143.3
+  ]
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "_note": "Score and 'better than' read from each run's end screen in the run's recording (a still is in each run folder). Dive #130, round 1. null: the model never opened the results screen (score from the in-game counter).",
+ "fable-5-1-high": [340, "72%"],
+ "fable-5-2-high": [415, "92%"],
+ "gpt-6.2-astra-high": [520, "99%"],
+ "opus-5-5-high": [420, "94%"],
+ "haiku-5-5-high": [445, "96%"],
+ "sonnet-5-5-high": [420, "94%"],
+ "gpt-6-luna-high": [470, null],
+ "gpt-6.1-terra-high": [365, "81%"],
+ "gpt-6.2-sol-high": [445, "96%"]
+}

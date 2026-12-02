@@ -1,0 +1,63 @@
+{
+ "harness": null,
+ "model": "claude-sonnet-5-5",
+ "effort": "high",
+ "cost_usd": 0.13494230000000002,
+ "turns": 20,
+ "subtype": "success",
+ "duration_ms": 131458,
+ "final": "I finished all 7 prompts. My final score was **490** and my depth was **4,900 m**. The game showed **\"Better than 98% of today's players.\"**\n\nThe game didn't show a result for every prompt at the moment I answered. I worked out prompts 2 to 6 from the score changes and the dive-log chart, so those labels are inferred. Only prompts 1 and 7 had their result screen read directly.\n\n| # | Prompt | My answer | Result |\n|---|---|---|---|\n| 1 | Capital city of any country | Ulaanbaatar | Deep Cut, +85 pts (850 m) |\n| 2 | Rom-com movie (1000+ IMDb votes) | Management | +85 pts (Deep Cut) |\n| 3 | One-word animal starting with \"ch\" or \"sh\" | Shearwater | +85 pts (Deep Cut) |\n| 4 | Something used to scoop | Melon baller | +60 pts (Rare) |\n| 5 | A fish (non-extinct) | Dragonet | +85 pts (Deep Cut) |\n| 6 | Battle royale video game (no browser-only games) | Spellbreak | +60 pts (Rare) |\n| 7 | Sport or game played with multiple balls at a time | Snooker | Schooler, +30 pts (300 m) |\n\nOn prompt 7 my first answer, \"Carrom\", was rejected with \"no echo. try again\". I then submitted Snooker, which was accepted, and that is the one that counted.",
+ "usage": {
+  "input_tokens": 38,
+  "cache_creation_input_tokens": 25519,
+  "cache_read_input_tokens": 282248,
+  "output_tokens": 3061,
+  "output_tokens_details": {
+   "thinking_tokens": 657
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 8156,
+   "ephemeral_5m_input_tokens": 17363
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 929,
+    "cache_read_input_tokens": 23965,
+    "cache_creation_input_tokens": 1554,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 1554,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 38,
+   "outputTokens": 3061,
+   "cacheReadInputTokens": 282248,
+   "cacheCreationInputTokens": 25519,
+   "webSearchRequests": 0,
+   "costUSD": 0.13494230000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 657,
+   "cacheCreationEphemeral5mInputTokens": 17363,
+   "cacheCreationEphemeral1hInputTokens": 8156,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "wall_s": 134.0
+}

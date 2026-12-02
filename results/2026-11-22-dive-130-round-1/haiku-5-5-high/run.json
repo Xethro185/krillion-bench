@@ -1,0 +1,63 @@
+{
+ "harness": "claude",
+ "model": "claude-haiku-5-5",
+ "effort": "high",
+ "cost_usd": 0.01674714,
+ "turns": 45,
+ "subtype": "success",
+ "duration_ms": 144616,
+ "final": "Today's Krillion dive (#130) is complete.\n\n**Final score: 445 points, depth 4,450m.** The result screen shows \"Better than 96% of today's players.\"\n\n| # | Prompt | My answer | Result | Points |\n|---|---|---|---|---|\n| 1 | Name a car brand | Tucker | Rare, \"Genuinely uncommon\" | 60 |\n| 2 | Name a book series (1,000+ Goodreads ratings on any one book) | Malazan Book of the Fallen | Rare | 60 |\n| 3 | Name an area in an airport | Sensory room | Deep Cut | 85 |\n| 4 | Name a weapon you throw or that launches a projectile (no guns) | Atlatl | Rare | 60 |\n| 5 | Name a restaurant chain where you build your own bowl | Bibibop Asian Grill | Rare | 60 |\n| 6 | Name a chronic medical condition | Hidradenitis suppurativa | Rare | 60 |\n| 7 | Name a part of the field or court in basketball, soccer, American football, cricket, or rugby | Popping crease | Rare | 60 |\n\nFor prompt 5 I typed \"Bibibop\", and the game corrected it to \"Bibibop Asian Grill\". I submitted the corrected name to confirm it, and it scored.\n\nI did not look at other players' answers during play. The result screen lists how many players chose each of my answers, but I only read that after the dive ended.",
+ "usage": {
+  "input_tokens": 56,
+  "cache_creation_input_tokens": 49363,
+  "cache_read_input_tokens": 670534,
+  "output_tokens": 6392,
+  "output_tokens_details": {
+   "thinking_tokens": 2895
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 8931,
+   "ephemeral_5m_input_tokens": 40432
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 699,
+    "cache_read_input_tokens": 46397,
+    "cache_creation_input_tokens": 2966,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 2966,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-haiku-5-5": {
+   "inputTokens": 56,
+   "outputTokens": 6392,
+   "cacheReadInputTokens": 670534,
+   "cacheCreationInputTokens": 49363,
+   "webSearchRequests": 0,
+   "costUSD": 0.01674714,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 2895,
+   "cacheCreationEphemeral5mInputTokens": 40432,
+   "cacheCreationEphemeral1hInputTokens": 8931,
+   "canonicalModel": "claude-haiku-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "wall_s": 147.2
+}

@@ -1,0 +1,210 @@
+{
+ "harness": "codex",
+ "model": "gpt-6.2-sol",
+ "effort": "high",
+ "cost_usd": 0.1317,
+ "turns": 15,
+ "wall_s": 199.5,
+ "tool_calls": 14,
+ "thinking_total_s": 0,
+ "prompts": [
+  {
+   "n": 1,
+   "question": "Name a car brand",
+   "seen_video_s": 22.06,
+   "answer": "Koenigsegg",
+   "model_s": 9.31,
+   "thinking_s": 0,
+   "entered_s": 13.99,
+   "entered_video_s": 36.06,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Koenigsegg",
+     "issued_s": 9.31,
+     "entered_s": 13.99,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 21.2,
+   "page_submitted_s": 34.5,
+   "page_time_used_s": 13.3,
+   "seen_after_clock_s": 0.9
+  },
+  {
+   "n": 2,
+   "question": "Name a book series (1,000+ Goodreads ratings on any one book)",
+   "seen_video_s": 48.55,
+   "answer": "The Steerswoman",
+   "model_s": 10.53,
+   "thinking_s": 0,
+   "entered_s": 22.39,
+   "entered_video_s": 70.94,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "The Steerswoman",
+     "issued_s": 10.53,
+     "entered_s": 22.39,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 49.3,
+   "page_submitted_s": 62.2,
+   "page_time_used_s": 12.9,
+   "seen_after_clock_s": -0.8
+  },
+  {
+   "n": 3,
+   "question": "Name an area in an airport",
+   "seen_video_s": 70.94,
+   "answer": "Deicing pad",
+   "model_s": 4.43,
+   "thinking_s": 0,
+   "entered_s": 19.33,
+   "entered_video_s": 90.27,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Deicing pad",
+     "issued_s": 4.43,
+     "entered_s": 19.33,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 71.7,
+   "page_submitted_s": 96.7,
+   "page_time_used_s": 25.0,
+   "seen_after_clock_s": -0.8
+  },
+  {
+   "n": 4,
+   "question": null,
+   "seen_video_s": 104.02,
+   "answer": "De-icing pad",
+   "model_s": 10.17,
+   "thinking_s": 0,
+   "entered_s": 15.28,
+   "entered_video_s": 119.29,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "De-icing pad",
+     "issued_s": 10.17,
+     "entered_s": 15.28,
+     "tool": "browser_script"
+    },
+    {
+     "answer": "Atlatl",
+     "issued_s": 22.63,
+     "entered_s": 33.8,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 120.0,
+   "page_submitted_s": 129.7,
+   "page_time_used_s": 9.7,
+   "seen_after_clock_s": -16.0
+  },
+  {
+   "n": 5,
+   "question": null,
+   "seen_video_s": 137.81,
+   "answer": "Bolay",
+   "model_s": 5.65,
+   "thinking_s": 0,
+   "entered_s": 17.72,
+   "entered_video_s": 155.53,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Bolay",
+     "issued_s": 5.65,
+     "entered_s": 17.72,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 138.4,
+   "page_submitted_s": 146.7,
+   "page_time_used_s": 8.3,
+   "seen_after_clock_s": -0.6
+  },
+  {
+   "n": 6,
+   "question": null,
+   "seen_video_s": 155.53,
+   "answer": "Primary ciliary dyskinesia",
+   "model_s": 5.1,
+   "thinking_s": 0,
+   "entered_s": 16.94,
+   "entered_video_s": 172.47,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Primary ciliary dyskinesia",
+     "issued_s": 5.1,
+     "entered_s": 16.94,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 156.3,
+   "page_submitted_s": 163.4,
+   "page_time_used_s": 7.1,
+   "seen_after_clock_s": -0.8
+  },
+  {
+   "n": 7,
+   "question": null,
+   "seen_video_s": 172.47,
+   "answer": "Popping crease",
+   "model_s": 6.77,
+   "thinking_s": 0,
+   "entered_s": 16.16,
+   "entered_video_s": 188.63,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Popping crease",
+     "issued_s": 6.77,
+     "entered_s": 16.16,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 173.2,
+   "page_submitted_s": 181.9,
+   "page_time_used_s": 8.7,
+   "seen_after_clock_s": -0.7
+  }
+ ],
+ "final": "Completed Krillion daily dive #130 with **495 points** and a depth of **4,950 m**. All seven answers scored, and the result beat **99% of today\u2019s players**.",
+ "page_answer_box_spans": [
+  [
+   21.2,
+   34.5
+  ],
+  [
+   49.3,
+   62.2
+  ],
+  [
+   71.7,
+   96.7
+  ],
+  [
+   120.0,
+   129.7
+  ],
+  [
+   138.4,
+   146.7
+  ],
+  [
+   156.3,
+   163.4
+  ],
+  [
+   173.2,
+   181.9
+  ]
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "harness": "codex",
+ "model": "gpt-6.1-terra",
+ "effort": "high",
+ "cost_usd": 0.0745,
+ "turns": 14,
+ "subtype": null,
+ "duration_ms": null,
+ "final": "Completed today’s daily dive: **365 points**, reaching **3,650 m**. That’s better than **81% of today’s players**.\n\nThe strongest answer was **“Silly mid-off”**, earning 85 points.",
+ "usage": {
+  "input_tokens": 361981,
+  "cached_input_tokens": 307072,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 856,
+  "reasoning_output_tokens": 21
+ },
+ "modelUsage": null,
+ "wall_s": 153.1
+}

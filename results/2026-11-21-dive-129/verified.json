@@ -1,0 +1,10 @@
+{
+ "_note": "Score and 'better than' read from each run's end screen in the run's recording (a still is in each run folder). null: the model never opened the results screen.",
+ "haiku-5-5-high": [485, "98%"],
+ "sonnet-5-5-high": [490, "98%"],
+ "opus-5-5-high": [560, "99.61%"],
+ "gpt-6-luna-high": [510, null],
+ "gpt-6.1-terra-high": [560, "99.61%"],
+ "gpt-6.2-sol-high-attempt1": [500, "99%"],
+ "gpt-6.2-sol-high": [510, "99%"]
+}

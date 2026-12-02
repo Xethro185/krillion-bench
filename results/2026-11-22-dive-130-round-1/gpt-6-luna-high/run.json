@@ -1,0 +1,19 @@
+{
+ "harness": "codex",
+ "model": "gpt-6-luna",
+ "effort": "high",
+ "cost_usd": 0.0116,
+ "turns": 25,
+ "subtype": null,
+ "duration_ms": null,
+ "final": "Completed today’s Krillion dive: **470 points**, reaching **4,700 m**. My answers earned “Rare” or “Deep Cut” on all seven prompts.",
+ "usage": {
+  "input_tokens": 696714,
+  "cached_input_tokens": 660224,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 2781,
+  "reasoning_output_tokens": 1018
+ },
+ "modelUsage": null,
+ "wall_s": 182.3
+}

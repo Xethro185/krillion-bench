@@ -1,0 +1,210 @@
+{
+ "harness": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "high",
+ "cost_usd": 0.1682327,
+ "turns": 29,
+ "wall_s": 145.9,
+ "tool_calls": 28,
+ "thinking_total_s": 9.6,
+ "prompts": [
+  {
+   "n": 1,
+   "question": "Name a car brand",
+   "seen_video_s": 15.88,
+   "answer": "Koenigsegg",
+   "model_s": 1.81,
+   "thinking_s": 0.18,
+   "entered_s": 6.22,
+   "entered_video_s": 22.1,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Koenigsegg",
+     "issued_s": 1.81,
+     "entered_s": 6.22,
+     "tool": "browser_act"
+    },
+    {
+     "answer": "Koenigsegg",
+     "issued_s": 9.77,
+     "entered_s": 11.75,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 16.3,
+   "page_submitted_s": 26.9,
+   "page_time_used_s": 10.6,
+   "seen_after_clock_s": -0.4
+  },
+  {
+   "n": 2,
+   "question": "Name a book series (1,000+ Goodreads ratings on any one book)",
+   "seen_video_s": 38.96,
+   "answer": "The Dark Tower",
+   "model_s": 2.46,
+   "thinking_s": 0,
+   "entered_s": 10.49,
+   "entered_video_s": 49.45,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "The Dark Tower",
+     "issued_s": 2.46,
+     "entered_s": 10.49,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 37.5,
+   "page_submitted_s": 42.7,
+   "page_time_used_s": 5.2,
+   "seen_after_clock_s": 1.5
+  },
+  {
+   "n": 3,
+   "question": "Name an area in an airport",
+   "seen_video_s": 51.92,
+   "answer": "Taxiway",
+   "model_s": 3.13,
+   "thinking_s": 0.75,
+   "entered_s": 6.88,
+   "entered_video_s": 58.8,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Taxiway",
+     "issued_s": 3.13,
+     "entered_s": 6.88,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 50.0,
+   "page_submitted_s": 56.3,
+   "page_time_used_s": 6.3,
+   "seen_after_clock_s": 1.9
+  },
+  {
+   "n": 4,
+   "question": "Name a weapon you throw or a weapon that launches a projectile (no guns)",
+   "seen_video_s": 68.9,
+   "answer": "Atlatl",
+   "model_s": 2.85,
+   "thinking_s": 0.41,
+   "entered_s": 6.63,
+   "entered_video_s": 75.53,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Atlatl",
+     "issued_s": 2.85,
+     "entered_s": 6.63,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 67.9,
+   "page_submitted_s": 73.0,
+   "page_time_used_s": 5.1,
+   "seen_after_clock_s": 1.0
+  },
+  {
+   "n": 5,
+   "question": "Name a restaurant chain where you build your own bowl",
+   "seen_video_s": 83.72,
+   "answer": "Salata",
+   "model_s": 2.69,
+   "thinking_s": 0.61,
+   "entered_s": 6.4,
+   "entered_video_s": 90.12,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Salata",
+     "issued_s": 2.69,
+     "entered_s": 6.4,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 84.3,
+   "page_submitted_s": 87.6,
+   "page_time_used_s": 3.3,
+   "seen_after_clock_s": -0.6
+  },
+  {
+   "n": 6,
+   "question": "Name a chronic medical condition",
+   "seen_video_s": 101.88,
+   "answer": "Sarcoidosis",
+   "model_s": 2.37,
+   "thinking_s": 0,
+   "entered_s": 6.06,
+   "entered_video_s": 107.94,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Sarcoidosis",
+     "issued_s": 2.37,
+     "entered_s": 6.06,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 100.1,
+   "page_submitted_s": 105.5,
+   "page_time_used_s": 5.4,
+   "seen_after_clock_s": 1.8
+  },
+  {
+   "n": 7,
+   "question": "Name a part of the field or court in basketball, soccer, American football, cricket, or rugby",
+   "seen_video_s": 115.87,
+   "answer": "Popping crease",
+   "model_s": 2.49,
+   "thinking_s": 0.29,
+   "entered_s": 6.18,
+   "entered_video_s": 122.05,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Popping crease",
+     "issued_s": 2.49,
+     "entered_s": 6.18,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 116.4,
+   "page_submitted_s": 119.6,
+   "page_time_used_s": 3.2,
+   "seen_after_clock_s": -0.5
+  }
+ ],
+ "final": "I played all 7 prompts. I finished with a score of **390** at a depth of **3,900m**, and the game showed **\"Better than 88% of today's players.\"**\n\n| # | Prompt | My answer | Result |\n|---|---|---|---|\n| 1 | Name a car brand | Koenigsegg | RARE, +60 pts, sank 600m |\n| 2 | Name a book series (1,000+ Goodreads ratings on any one book) | The Dark Tower | Schooler, +30 pts, sank 300m (inferred, see note) |\n| 3 | Name an area in an airport | Taxiway | RARE, +60 pts, sank about 600m |\n| 4 | Name a weapon you throw or that launches a projectile (no guns) | Atlatl | RARE, +60 pts, sank about 600m |\n| 5 | Name a restaurant chain where you build your own bowl | Salata | RARE, +60 pts, sank 600m |\n| 6 | Name a chronic medical condition | Sarcoidosis | RARE, +60 pts, sank about 600m |\n| 7 | Name a part of the field or court in basketball, soccer, American football, cricket, or rugby | Popping crease | RARE, +60 pts, sank 600m |\n\nFor prompt 2 I didn't capture the result screen. I worked it out from the numbers: the score went from 60 to 90 (+30) and the depth from 600m to 900m. The final dive log also shows prompt 2 as the only shallow marker. The game's own tiers put 30 points at Schooler.\n\nFor prompts 3, 4 and 6 I only saw the \"RARE \u00b7 60\" label and the depth readout, not the full result card.",
+ "page_answer_box_spans": [
+  [
+   16.3,
+   26.9
+  ],
+  [
+   37.5,
+   42.7
+  ],
+  [
+   50.0,
+   56.3
+  ],
+  [
+   67.9,
+   73.0
+  ],
+  [
+   84.3,
+   87.6
+  ],
+  [
+   100.1,
+   105.5
+  ],
+  [
+   116.4,
+   119.6
+  ]
+ ]
+}

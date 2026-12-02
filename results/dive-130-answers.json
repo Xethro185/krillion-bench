@@ -1,0 +1,560 @@
+{
+ "2026-11-22/fable-5-1-high": {
+  "1": [
+   "Koenigsegg",
+   40873,
+   60
+  ],
+  "2": [
+   "Belgariad",
+   662,
+   60
+  ],
+  "3": [
+   "Customs",
+   9702,
+   30
+  ],
+  "4": [
+   "Atlatl",
+   16635,
+   60
+  ],
+  "5": [
+   "CAVA",
+   69076,
+   10
+  ],
+  "6": [
+   "Sarcoidosis",
+   1306,
+   60
+  ],
+  "7": [
+   "Popping crease",
+   2987,
+   60
+  ]
+ },
+ "2026-11-22/fable-5-2-high": {
+  "1": [
+   "Daihatsu",
+   8423,
+   60
+  ],
+  "2": [
+   "The Chronicles of Prydain",
+   455,
+   60
+  ],
+  "3": [
+   "Tarmac",
+   17049,
+   30
+  ],
+  "4": [
+   "Plumbata",
+   627,
+   85
+  ],
+  "5": [
+   "Genghis Grill",
+   3668,
+   60
+  ],
+  "6": [
+   "Sarcoidosis",
+   1395,
+   60
+  ],
+  "7": [
+   "Popping crease",
+   3193,
+   60
+  ]
+ },
+ "2026-11-22/gpt-6-luna-high": {},
+ "2026-11-22/gpt-6.1-terra-high": {
+  "1": [
+   "Koenigsegg",
+   45104,
+   60
+  ],
+  "2": [
+   "The Chronicles of Prydain",
+   466,
+   60
+  ],
+  "3": [
+   "Customs",
+   10957,
+   30
+  ],
+  "4": [
+   "Atlatl",
+   17915,
+   60
+  ],
+  "5": [
+   "CAVA",
+   71541,
+   10
+  ],
+  "6": [
+   "Sarcoidosis",
+   1463,
+   60
+  ],
+  "7": [
+   "Silly mid-off",
+   3990,
+   85
+  ]
+ },
+ "2026-11-22/gpt-6.2-astra-high": {
+  "1": [
+   "Pagani",
+   16188,
+   60
+  ],
+  "2": [
+   "Bartimaeus",
+   513,
+   60
+  ],
+  "3": [
+   "De-icing pad",
+   1082,
+   60
+  ],
+  "4": [
+   "Plumbata",
+   602,
+   85
+  ],
+  "5": [
+   "Bolay",
+   1762,
+   85
+  ],
+  "6": [
+   "Alkaptonuria",
+   1133,
+   85
+  ],
+  "7": [
+   "Return crease",
+   274,
+   85
+  ]
+ },
+ "2026-11-22/gpt-6.2-sol-high": {
+  "1": [
+   "Daihatsu",
+   8911,
+   60
+  ],
+  "2": [
+   "The Chronicles of Prydain",
+   469,
+   60
+  ],
+  "3": [
+   "Baggage sorting room",
+   3924,
+   60
+  ],
+  "4": [
+   "Atlatl",
+   18008,
+   60
+  ],
+  "5": [
+   "Genghis Grill",
+   3753,
+   60
+  ],
+  "6": [
+   "Myasthenia gravis",
+   2082,
+   60
+  ],
+  "7": [
+   "Long leg",
+   294,
+   85
+  ]
+ },
+ "2026-11-22/haiku-5-5-high": {
+  "1": [
+   "Tucker",
+   436,
+   60
+  ],
+  "2": [
+   "Malazan Book of the Fallen",
+   355,
+   60
+  ],
+  "3": [
+   "Sensory room",
+   6215,
+   85
+  ],
+  "4": [
+   "Atlatl",
+   17427,
+   60
+  ],
+  "5": [
+   "Bibibop Asian Grill",
+   6738,
+   60
+  ],
+  "6": [
+   "Hidradenitis suppurativa",
+   1419,
+   60
+  ],
+  "7": [
+   "Popping crease",
+   3213,
+   60
+  ]
+ },
+ "2026-11-22/opus-5-5-high": {
+  "1": [
+   "Tatra",
+   1069,
+   60
+  ],
+  "2": [
+   "Gormenghast",
+   509,
+   60
+  ],
+  "3": [
+   "Chapel",
+   8364,
+   60
+  ],
+  "4": [
+   "Atlatl",
+   16872,
+   60
+  ],
+  "5": [
+   "Bibibop Asian Grill",
+   6626,
+   60
+  ],
+  "6": [
+   "Sarcoidosis",
+   1332,
+   60
+  ],
+  "7": [
+   "Popping crease",
+   3055,
+   60
+  ]
+ },
+ "2026-11-22/sonnet-5-5-high": {
+  "1": [
+   "Koenigsegg",
+   43761,
+   60
+  ],
+  "2": [
+   "Earthsea Cycle",
+   1210,
+   60
+  ],
+  "3": [
+   "Jet bridge",
+   5420,
+   60
+  ],
+  "4": [
+   "Atlatl",
+   17503,
+   60
+  ],
+  "5": [
+   "Pokeworks",
+   2440,
+   60
+  ],
+  "6": [
+   "Ankylosing spondylitis",
+   4478,
+   60
+  ],
+  "7": [
+   "Popping crease",
+   3235,
+   60
+  ]
+ },
+ "2026-11-22-r2/fable-5-1-high": {
+  "1": [
+   "Tatra",
+   1362,
+   60
+  ],
+  "2": [
+   "Malazan Book of the Fallen",
+   413,
+   60
+  ],
+  "3": [
+   "Tarmac",
+   18605,
+   30
+  ],
+  "4": [
+   "Atlatl",
+   18901,
+   60
+  ],
+  "5": [
+   "Pokeworks",
+   2537,
+   60
+  ],
+  "6": [
+   "Sarcoidosis",
+   1593,
+   60
+  ],
+  "7": [
+   "Popping crease",
+   3611,
+   60
+  ]
+ },
+ "2026-11-22-r2/fable-5-2-high": {
+  "1": [
+   "Daihatsu",
+   9523,
+   60
+  ],
+  "2": [
+   "The Chronicles of Prydain",
+   494,
+   60
+  ],
+  "3": [
+   "Tarmac",
+   18513,
+   30
+  ],
+  "4": [
+   "Chakram",
+   20079,
+   60
+  ],
+  "5": [
+   "Bibibop Asian Grill",
+   7018,
+   60
+  ],
+  "6": [
+   "Ankylosing spondylitis",
+   4940,
+   60
+  ],
+  "7": [
+   "Popping crease",
+   3593,
+   60
+  ]
+ },
+ "2026-11-22-r2/gpt-6-luna-high": {},
+ "2026-11-22-r2/gpt-6.1-terra-high": {
+  "1": [
+   "Koenigsegg",
+   46102,
+   60
+  ],
+  "2": [
+   "The Chronicles of Prydain",
+   476,
+   60
+  ],
+  "3": [
+   "Customs",
+   11236,
+   30
+  ],
+  "4": [
+   "Atlatl",
+   18228,
+   60
+  ],
+  "5": [
+   "Moe's Southwest Grill",
+   13928,
+   60
+  ],
+  "6": [
+   "Ankylosing spondylitis",
+   4725,
+   60
+  ],
+  "7": [
+   "Crease",
+   10662,
+   60
+  ]
+ },
+ "2026-11-22-r2/gpt-6.2-astra-high": {
+  "1": [
+   "Koenigsegg",
+   46753,
+   60
+  ],
+  "2": [
+   "The Books of the Raksura",
+   86,
+   85
+  ],
+  "3": [
+   "Run-up area",
+   316,
+   85
+  ],
+  "4": [
+   "Kpinga",
+   1039,
+   85
+  ],
+  "5": [
+   "Mahana Fresh",
+   89,
+   85
+  ],
+  "6": [
+   "Alkaptonuria",
+   1347,
+   85
+  ],
+  "7": [
+   "Return crease",
+   311,
+   85
+  ]
+ },
+ "2026-11-22-r2/gpt-6.2-sol-high": {
+  "1": [
+   "Koenigsegg",
+   46424,
+   60
+  ],
+  "2": [
+   "The Steerswoman",
+   135,
+   85
+  ],
+  "3": [
+   "De-icing pad",
+   1212,
+   60
+  ],
+  "4": [
+   "Atlatl",
+   18336,
+   60
+  ],
+  "5": [
+   "Bolay",
+   1848,
+   85
+  ],
+  "6": [
+   "Primary ciliary dyskinesia",
+   125,
+   85
+  ],
+  "7": [
+   "Popping crease",
+   3468,
+   60
+  ]
+ },
+ "2026-11-22-r2/haiku-5-5-high": {
+  "1": [
+   "Tatra",
+   1306,
+   60
+  ],
+  "2": [
+   "Lymond Chronicles",
+   41,
+   85
+  ],
+  "3": [
+   "Sterile corridor",
+   37,
+   85
+  ],
+  "4": [
+   "Atlatl",
+   18518,
+   60
+  ],
+  "5": [
+   "Bibibop Asian Grill",
+   6953,
+   60
+  ],
+  "6": [
+   "Hemochromatosis",
+   1638,
+   60
+  ],
+  "7": [
+   "Popping crease",
+   3516,
+   60
+  ]
+ },
+ "2026-11-22-r2/opus-5-5-high": {
+  "1": [
+   "Lancia",
+   4467,
+   60
+  ],
+  "2": [
+   "Belgariad",
+   761,
+   60
+  ],
+  "3": [
+   "Tarmac",
+   18400,
+   30
+  ],
+  "4": [
+   "Atlatl",
+   18701,
+   60
+  ],
+  "5": [
+   "Genghis Grill",
+   3833,
+   60
+  ],
+  "6": [
+   "Sarcoidosis",
+   1568,
+   60
+  ],
+  "7": [
+   "Popping crease",
+   3565,
+   60
+  ]
+ },
+ "2026-11-22-r2/sonnet-5-5-high": {}
+}

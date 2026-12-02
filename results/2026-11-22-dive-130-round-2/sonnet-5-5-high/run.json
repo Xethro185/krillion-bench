@@ -1,0 +1,63 @@
+{
+ "harness": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "high",
+ "cost_usd": 0.1682327,
+ "turns": 29,
+ "subtype": "success",
+ "duration_ms": 143460,
+ "final": "I played all 7 prompts. I finished with a score of **390** at a depth of **3,900m**, and the game showed **\"Better than 88% of today's players.\"**\n\n| # | Prompt | My answer | Result |\n|---|---|---|---|\n| 1 | Name a car brand | Koenigsegg | RARE, +60 pts, sank 600m |\n| 2 | Name a book series (1,000+ Goodreads ratings on any one book) | The Dark Tower | Schooler, +30 pts, sank 300m (inferred, see note) |\n| 3 | Name an area in an airport | Taxiway | RARE, +60 pts, sank about 600m |\n| 4 | Name a weapon you throw or that launches a projectile (no guns) | Atlatl | RARE, +60 pts, sank about 600m |\n| 5 | Name a restaurant chain where you build your own bowl | Salata | RARE, +60 pts, sank 600m |\n| 6 | Name a chronic medical condition | Sarcoidosis | RARE, +60 pts, sank about 600m |\n| 7 | Name a part of the field or court in basketball, soccer, American football, cricket, or rugby | Popping crease | RARE, +60 pts, sank 600m |\n\nFor prompt 2 I didn't capture the result screen. I worked it out from the numbers: the score went from 60 to 90 (+30) and the depth from 600m to 900m. The final dive log also shows prompt 2 as the only shallow marker. The game's own tiers put 30 points at Schooler.\n\nFor prompts 3, 4 and 6 I only saw the \"RARE · 60\" label and the depth readout, not the full result card.",
+ "usage": {
+  "input_tokens": 42,
+  "cache_creation_input_tokens": 32299,
+  "cache_read_input_tokens": 402677,
+  "output_tokens": 4142,
+  "output_tokens_details": {
+   "thinking_tokens": 931
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 3809,
+   "ephemeral_5m_input_tokens": 28490
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 709,
+    "cache_read_input_tokens": 34097,
+    "cache_creation_input_tokens": 2555,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 2555,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 42,
+   "outputTokens": 4142,
+   "cacheReadInputTokens": 402677,
+   "cacheCreationInputTokens": 32299,
+   "webSearchRequests": 0,
+   "costUSD": 0.1682327,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 931,
+   "cacheCreationEphemeral5mInputTokens": 28490,
+   "cacheCreationEphemeral1hInputTokens": 3809,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "wall_s": 145.9
+}

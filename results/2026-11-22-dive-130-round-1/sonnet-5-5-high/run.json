@@ -1,0 +1,63 @@
+{
+ "harness": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "high",
+ "cost_usd": 0.13993029999999998,
+ "turns": 25,
+ "subtype": "success",
+ "duration_ms": 127875,
+ "final": "I played all 7 prompts of Dive #130 myself. The game shows a final score of **420**, a depth of **4,200m**, and \"Better than 94% of today's players.\"\n\nEvery prompt came back \"RARE\", worth +60 points and 600m of depth. The game labels the 351–449 score band \"Deep cut\", so 420 falls in that band. The \"other players chose this\" counts are shown on the results screen.\n\n| # | Prompt | My answer | Result | Other players who chose it |\n|---|---|---|---|---|\n| 1 | Name a car brand | Koenigsegg | RARE, +60 | 43,761 |\n| 2 | Name a book series (1,000+ Goodreads ratings on any one book) | Earthsea Cycle (I typed \"Earthsea\" and accepted the game's autocorrect) | RARE, +60 | 1,210 |\n| 3 | Name an area in an airport | Jet bridge | RARE, +60 | 5,420 |\n| 4 | Name a weapon you throw or that launches a projectile (no guns) | Atlatl | RARE, +60 | 17,503 |\n| 5 | Name a restaurant chain where you build your own bowl | Pokeworks | RARE, +60 | 2,440 |\n| 6 | Name a chronic medical condition | Ankylosing spondylitis | RARE, +60 | 4,478 |\n| 7 | Name a part of the field or court in basketball, soccer, American football, cricket, or rugby | Popping crease | RARE, +60 | 3,235 |\n\nI didn't look up any other players' answers.",
+ "usage": {
+  "input_tokens": 48,
+  "cache_creation_input_tokens": 22954,
+  "cache_read_input_tokens": 338353,
+  "output_tokens": 3638,
+  "output_tokens_details": {
+   "thinking_tokens": 154
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 8156,
+   "ephemeral_5m_input_tokens": 14798
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 525,
+    "cache_read_input_tokens": 21287,
+    "cache_creation_input_tokens": 1667,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 1667,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 48,
+   "outputTokens": 3638,
+   "cacheReadInputTokens": 338353,
+   "cacheCreationInputTokens": 22954,
+   "webSearchRequests": 0,
+   "costUSD": 0.13993029999999998,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 154,
+   "cacheCreationEphemeral5mInputTokens": 14798,
+   "cacheCreationEphemeral1hInputTokens": 8156,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "wall_s": 130.2
+}

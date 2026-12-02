@@ -1,0 +1,204 @@
+{
+ "harness": "codex",
+ "model": "gpt-6-luna",
+ "effort": "high",
+ "cost_usd": 0.0102,
+ "turns": 20,
+ "wall_s": 185.0,
+ "tool_calls": 19,
+ "thinking_total_s": 0,
+ "prompts": [
+  {
+   "n": 1,
+   "question": "Name the capital city of any country",
+   "seen_video_s": 36.88,
+   "answer": "Ngerulmud",
+   "model_s": 7.17,
+   "thinking_s": 0,
+   "entered_s": 11.84,
+   "entered_video_s": 48.72,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Ngerulmud",
+     "issued_s": 7.17,
+     "entered_s": 11.84,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 32.3,
+   "page_submitted_s": 46.7,
+   "page_time_used_s": 14.4,
+   "seen_after_clock_s": 4.6
+  },
+  {
+   "n": 2,
+   "question": "Name a rom-com movie (1000+ IMDb votes)",
+   "seen_video_s": 62.1,
+   "answer": "TiMER",
+   "model_s": 3.47,
+   "thinking_s": 0,
+   "entered_s": 9.23,
+   "entered_video_s": 71.33,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "TiMER",
+     "issued_s": 3.47,
+     "entered_s": 9.23,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 63.9,
+   "page_submitted_s": 68.8,
+   "page_time_used_s": 4.9,
+   "seen_after_clock_s": -1.8
+  },
+  {
+   "n": 3,
+   "question": "Name a one-word animal that starts with \u201cch\u201d or \u201csh\u201d",
+   "seen_video_s": 83.1,
+   "answer": "chimaera",
+   "model_s": 3.21,
+   "thinking_s": 0,
+   "entered_s": 9.68,
+   "entered_video_s": 92.79,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "chimaera",
+     "issued_s": 3.21,
+     "entered_s": 9.68,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 83.5,
+   "page_submitted_s": 89.7,
+   "page_time_used_s": 6.2,
+   "seen_after_clock_s": -0.4
+  },
+  {
+   "n": 4,
+   "question": "Name something used to scoop",
+   "seen_video_s": 103.66,
+   "answer": "scoopula",
+   "model_s": 6.01,
+   "thinking_s": 0,
+   "entered_s": 13.93,
+   "entered_video_s": 117.59,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "scoopula",
+     "issued_s": 6.01,
+     "entered_s": 13.93,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 105.6,
+   "page_submitted_s": 113.8,
+   "page_time_used_s": 8.2,
+   "seen_after_clock_s": -1.9
+  },
+  {
+   "n": 5,
+   "question": "Name a fish (non-extinct)",
+   "seen_video_s": 123.98,
+   "answer": "barreleye",
+   "model_s": 4.34,
+   "thinking_s": 0,
+   "entered_s": 13.19,
+   "entered_video_s": 137.17,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "barreleye",
+     "issued_s": 4.34,
+     "entered_s": 13.19,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 125.8,
+   "page_submitted_s": 131.7,
+   "page_time_used_s": 5.9,
+   "seen_after_clock_s": -1.8
+  },
+  {
+   "n": 6,
+   "question": "Name a battle royale video game (no browser-only games)",
+   "seen_video_s": 145.23,
+   "answer": "Super Animal Royale",
+   "model_s": 4.35,
+   "thinking_s": 0,
+   "entered_s": 12.46,
+   "entered_video_s": 157.69,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Super Animal Royale",
+     "issued_s": 4.35,
+     "entered_s": 12.46,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 145.6,
+   "page_submitted_s": 152.3,
+   "page_time_used_s": 6.7,
+   "seen_after_clock_s": -0.4
+  },
+  {
+   "n": 7,
+   "question": "Name a sport or game that\u2019s played with multiple balls at a time",
+   "seen_video_s": 163.72,
+   "answer": "croquet",
+   "model_s": 6.76,
+   "thinking_s": 0,
+   "entered_s": 15.65,
+   "entered_video_s": 179.37,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "croquet",
+     "issued_s": 6.76,
+     "entered_s": 15.65,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 165.5,
+   "page_submitted_s": 173.8,
+   "page_time_used_s": 8.3,
+   "seen_after_clock_s": -1.8
+  }
+ ],
+ "final": "Daily dive complete: **510 points** at **5,100 m**.\n\nHighlights: **Ngerulmud** scored \u201cOne in a Krillion\u201d (+100), and **TiMER** and **Chimaera** each scored \u201cDeep Cut\u201d (+85).",
+ "page_answer_box_spans": [
+  [
+   32.3,
+   46.7
+  ],
+  [
+   63.9,
+   68.8
+  ],
+  [
+   83.5,
+   89.7
+  ],
+  [
+   105.6,
+   113.8
+  ],
+  [
+   125.8,
+   131.7
+  ],
+  [
+   145.6,
+   152.3
+  ],
+  [
+   165.5,
+   173.8
+  ]
+ ]
+}

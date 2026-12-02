@@ -1,0 +1,19 @@
+{
+ "harness": "codex",
+ "model": "gpt-6.2-sol",
+ "effort": "high",
+ "cost_usd": 0.1317,
+ "turns": 15,
+ "subtype": null,
+ "duration_ms": null,
+ "final": "Completed Krillion daily dive #130 with **495 points** and a depth of **4,950 m**. All seven answers scored, and the result beat **99% of today’s players**.",
+ "usage": {
+  "input_tokens": 400672,
+  "cached_input_tokens": 368512,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 3057,
+  "reasoning_output_tokens": 33
+ },
+ "modelUsage": null,
+ "wall_s": 199.5
+}

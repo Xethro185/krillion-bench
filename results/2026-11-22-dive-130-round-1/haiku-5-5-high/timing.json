@@ -1,0 +1,204 @@
+{
+ "harness": "claude",
+ "model": "claude-haiku-5-5",
+ "effort": "high",
+ "cost_usd": 0.01674714,
+ "turns": 45,
+ "wall_s": 147.2,
+ "tool_calls": 44,
+ "thinking_total_s": 12.3,
+ "prompts": [
+  {
+   "n": 1,
+   "question": "Name a car brand",
+   "seen_video_s": 13.75,
+   "answer": "Tucker",
+   "model_s": 1.45,
+   "thinking_s": 0.54,
+   "entered_s": 3.46,
+   "entered_video_s": 17.21,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Tucker",
+     "issued_s": 1.45,
+     "entered_s": 3.46,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 13.4,
+   "page_submitted_s": 16.5,
+   "page_time_used_s": 3.1,
+   "seen_after_clock_s": 0.3
+  },
+  {
+   "n": 2,
+   "question": "Name a book series (1,000+ Goodreads ratings on any one book)",
+   "seen_video_s": 25.43,
+   "answer": "Malazan Book of the Fallen",
+   "model_s": 3.51,
+   "thinking_s": 2.04,
+   "entered_s": 5.53,
+   "entered_video_s": 30.97,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Malazan Book of the Fallen",
+     "issued_s": 3.51,
+     "entered_s": 5.53,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 27.3,
+   "page_submitted_s": 30.2,
+   "page_time_used_s": 2.9,
+   "seen_after_clock_s": -1.9
+  },
+  {
+   "n": 3,
+   "question": "Name an area in an airport",
+   "seen_video_s": 42.53,
+   "answer": "Sensory room",
+   "model_s": 3.47,
+   "thinking_s": 1.27,
+   "entered_s": 5.48,
+   "entered_video_s": 48.01,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Sensory room",
+     "issued_s": 3.47,
+     "entered_s": 5.48,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 42.9,
+   "page_submitted_s": 47.3,
+   "page_time_used_s": 4.4,
+   "seen_after_clock_s": -0.4
+  },
+  {
+   "n": 4,
+   "question": "Name a weapon you throw or a weapon that launches a projectile (no guns)",
+   "seen_video_s": 59.45,
+   "answer": "Atlatl",
+   "model_s": 2.51,
+   "thinking_s": 0.46,
+   "entered_s": 6.83,
+   "entered_video_s": 66.28,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Atlatl",
+     "issued_s": 2.51,
+     "entered_s": 6.83,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 59.7,
+   "page_submitted_s": 63.2,
+   "page_time_used_s": 3.5,
+   "seen_after_clock_s": -0.2
+  },
+  {
+   "n": 5,
+   "question": null,
+   "seen_video_s": 73.38,
+   "answer": "Bibibop",
+   "model_s": 3.56,
+   "thinking_s": 1.43,
+   "entered_s": 7.76,
+   "entered_video_s": 81.14,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Bibibop",
+     "issued_s": 3.56,
+     "entered_s": 7.76,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 73.7,
+   "page_submitted_s": 86.6,
+   "page_time_used_s": 12.9,
+   "seen_after_clock_s": -0.3
+  },
+  {
+   "n": 6,
+   "question": "Name a chronic medical condition",
+   "seen_video_s": 101.34,
+   "answer": "Hidradenitis suppurativa",
+   "model_s": 2.9,
+   "thinking_s": 0.56,
+   "entered_s": 6.15,
+   "entered_video_s": 107.5,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Hidradenitis suppurativa",
+     "issued_s": 2.9,
+     "entered_s": 6.15,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 101.3,
+   "page_submitted_s": 105.5,
+   "page_time_used_s": 4.2,
+   "seen_after_clock_s": 0.0
+  },
+  {
+   "n": 7,
+   "question": "Name a part of the field or court in basketball, soccer, American football, cricket, or rugby",
+   "seen_video_s": 118.5,
+   "answer": "Popping crease",
+   "model_s": 4.05,
+   "thinking_s": 1.33,
+   "entered_s": 7.27,
+   "entered_video_s": 125.77,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Popping crease",
+     "issued_s": 4.05,
+     "entered_s": 7.27,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 118.8,
+   "page_submitted_s": 123.8,
+   "page_time_used_s": 5.0,
+   "seen_after_clock_s": -0.3
+  }
+ ],
+ "final": "Today's Krillion dive (#130) is complete.\n\n**Final score: 445 points, depth 4,450m.** The result screen shows \"Better than 96% of today's players.\"\n\n| # | Prompt | My answer | Result | Points |\n|---|---|---|---|---|\n| 1 | Name a car brand | Tucker | Rare, \"Genuinely uncommon\" | 60 |\n| 2 | Name a book series (1,000+ Goodreads ratings on any one book) | Malazan Book of the Fallen | Rare | 60 |\n| 3 | Name an area in an airport | Sensory room | Deep Cut | 85 |\n| 4 | Name a weapon you throw or that launches a projectile (no guns) | Atlatl | Rare | 60 |\n| 5 | Name a restaurant chain where you build your own bowl | Bibibop Asian Grill | Rare | 60 |\n| 6 | Name a chronic medical condition | Hidradenitis suppurativa | Rare | 60 |\n| 7 | Name a part of the field or court in basketball, soccer, American football, cricket, or rugby | Popping crease | Rare | 60 |\n\nFor prompt 5 I typed \"Bibibop\", and the game corrected it to \"Bibibop Asian Grill\". I submitted the corrected name to confirm it, and it scored.\n\nI did not look at other players' answers during play. The result screen lists how many players chose each of my answers, but I only read that after the dive ended.",
+ "page_answer_box_spans": [
+  [
+   13.4,
+   16.5
+  ],
+  [
+   27.3,
+   30.2
+  ],
+  [
+   42.9,
+   47.3
+  ],
+  [
+   59.7,
+   63.2
+  ],
+  [
+   73.7,
+   86.6
+  ],
+  [
+   101.3,
+   105.5
+  ],
+  [
+   118.8,
+   123.8
+  ]
+ ]
+}

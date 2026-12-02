@@ -1,0 +1,63 @@
+{
+ "harness": "cic",
+ "model": "claude-sonnet-5-5",
+ "effort": "high",
+ "cost_usd": 0.25634920000000005,
+ "turns": 42,
+ "subtype": "success",
+ "duration_ms": 247163,
+ "final": "I finished Krillion dive #130 with a **score of 385** and a **depth of 3,850 m**. The game showed \"Better than 85% of today's players.\"\n\nOne prompt (3) scored nothing. I typed before the input box had appeared, then my retry came in after the clock ran out, so it showed \"Nothing landed.\" The \"other players chose this\" counts below are the ones the results page showed for each of my answers.\n\n| # | Prompt | My answer | Result |\n|---|---|---|---|\n| 1 | Name a car brand | Spyker | Rare, +60 (5,175 other players chose this) |\n| 2 | Name a book series (1,000+ Goodreads ratings on any one book) | Gormenghast | Rare, +60 (802 others) |\n| 3 | Name an area in an airport | Jet bridge, not registered | Nothing landed, +0 |\n| 4 | Name a weapon you throw or that launches a projectile (no guns) | Bolas | Rare, +60 (12,855 others) |\n| 5 | Name a restaurant chain where you build your own bowl | Pokeworks | Rare, +60 (3,208 others) |\n| 6 | Name a chronic medical condition | Hidradenitis suppurativa | Rare, +60 (2,007 others) |\n| 7 | Name a part of the field or court in basketball, soccer, American football, cricket, or rugby | Coffin corner | Deep Cut, +85 (1,483 others) |\n\nI didn't look up any other players' answers.",
+ "usage": {
+  "input_tokens": 40,
+  "cache_creation_input_tokens": 41435,
+  "cache_read_input_tokens": 523492,
+  "output_tokens": 7634,
+  "output_tokens_details": {
+   "thinking_tokens": 765
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 15995,
+   "ephemeral_5m_input_tokens": 25440
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 497,
+    "cache_read_input_tokens": 38931,
+    "cache_creation_input_tokens": 2504,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 2504,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 40,
+   "outputTokens": 7634,
+   "cacheReadInputTokens": 523492,
+   "cacheCreationInputTokens": 41435,
+   "webSearchRequests": 0,
+   "costUSD": 0.25634920000000005,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 765,
+   "cacheCreationEphemeral5mInputTokens": 25440,
+   "cacheCreationEphemeral1hInputTokens": 15995,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "wall_s": 250.1
+}

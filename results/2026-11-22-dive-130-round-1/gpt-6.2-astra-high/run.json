@@ -1,0 +1,19 @@
+{
+ "harness": "codex",
+ "model": "gpt-6.2-astra",
+ "effort": "high",
+ "cost_usd": 0.5172,
+ "turns": 13,
+ "subtype": null,
+ "duration_ms": null,
+ "final": "Completed Krillion Daily Dive #130 with **520 points**, reaching **5,200 m**. All seven answers scored, and the last four earned Deep Cut ratings.\n\n| Rating | Answers | Points each |\n|---|---|---:|\n| Rare | Pagani, Bartimaeus, De-icing pad | 60 |\n| Deep Cut | Plumbata, Bolay, Alkaptonuria, Return crease | 85 |",
+ "usage": {
+  "input_tokens": 302326,
+  "cached_input_tokens": 256512,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 1202,
+  "reasoning_output_tokens": 0
+ },
+ "modelUsage": null,
+ "wall_s": 227.2
+}

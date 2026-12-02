@@ -1,0 +1,7 @@
+{
+ "_note": "Runs in the user's own Chrome (Krillion data cleared before each). Score and 'better than' read off the end screen in the run's recording. Dive #130. Sol ran in the Codex desktop app with its Chrome plugin; its usage is from the Codex session log, its video starts at prompt 3.",
+ "haiku-5-5-high-cic": [470, "98%"],
+ "opus-5-5-high-cic": [420, "94%"],
+ "gpt-6.2-sol-high-manual": [545, "99.50%"],
+ "gpt-6-luna-high-manual": [470, "98%"]
+}

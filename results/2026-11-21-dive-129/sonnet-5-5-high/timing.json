@@ -1,0 +1,210 @@
+{
+ "harness": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "high",
+ "cost_usd": 0.13494230000000002,
+ "turns": 20,
+ "wall_s": 134.0,
+ "tool_calls": 19,
+ "thinking_total_s": 8.0,
+ "prompts": [
+  {
+   "n": 1,
+   "question": "Name the capital city of any country",
+   "seen_video_s": 17.32,
+   "answer": "Ulaanbaatar",
+   "model_s": 1.9,
+   "thinking_s": 0,
+   "entered_s": 4.26,
+   "entered_video_s": 21.59,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Ulaanbaatar",
+     "issued_s": 1.9,
+     "entered_s": 4.26,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 17.4,
+   "page_submitted_s": 20.6,
+   "page_time_used_s": 3.2,
+   "seen_after_clock_s": -0.1
+  },
+  {
+   "n": 2,
+   "question": "Name a rom-com movie (1000+ IMDb votes)",
+   "seen_video_s": 33.05,
+   "answer": "Management",
+   "model_s": 2.18,
+   "thinking_s": 0,
+   "entered_s": 12.27,
+   "entered_video_s": 45.31,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Management",
+     "issued_s": 2.18,
+     "entered_s": 12.27,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 32.8,
+   "page_submitted_s": 36.6,
+   "page_time_used_s": 3.8,
+   "seen_after_clock_s": 0.2
+  },
+  {
+   "n": 3,
+   "question": "Name a one-word animal that starts with \u201cch\u201d or \u201csh\u201d",
+   "seen_video_s": 45.31,
+   "answer": "Shearwater",
+   "model_s": 2.88,
+   "thinking_s": 1.43,
+   "entered_s": 8.15,
+   "entered_video_s": 53.46,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Shearwater",
+     "issued_s": 2.88,
+     "entered_s": 8.15,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 46.3,
+   "page_submitted_s": 51.1,
+   "page_time_used_s": 4.8,
+   "seen_after_clock_s": -1.0
+  },
+  {
+   "n": 4,
+   "question": "Name something used to scoop",
+   "seen_video_s": 61.28,
+   "answer": "Melon baller",
+   "model_s": 1.75,
+   "thinking_s": 0,
+   "entered_s": 12.74,
+   "entered_video_s": 74.02,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Melon baller",
+     "issued_s": 1.75,
+     "entered_s": 12.74,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 61.8,
+   "page_submitted_s": 64.3,
+   "page_time_used_s": 2.5,
+   "seen_after_clock_s": -0.5
+  },
+  {
+   "n": 5,
+   "question": "Name a fish (non-extinct)",
+   "seen_video_s": 74.02,
+   "answer": "Dragonet",
+   "model_s": 1.59,
+   "thinking_s": 0,
+   "entered_s": 11.28,
+   "entered_video_s": 85.3,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Dragonet",
+     "issued_s": 1.59,
+     "entered_s": 11.28,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 72.0,
+   "page_submitted_s": 77.3,
+   "page_time_used_s": 5.3,
+   "seen_after_clock_s": 2.0
+  },
+  {
+   "n": 6,
+   "question": "Name a battle royale video game (no browser-only games)",
+   "seen_video_s": 85.3,
+   "answer": "Spellbreak",
+   "model_s": 1.99,
+   "thinking_s": 0,
+   "entered_s": 12.14,
+   "entered_video_s": 97.44,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Spellbreak",
+     "issued_s": 1.99,
+     "entered_s": 12.14,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 85.8,
+   "page_submitted_s": 88.6,
+   "page_time_used_s": 2.8,
+   "seen_after_clock_s": -0.5
+  },
+  {
+   "n": 7,
+   "question": "Name a sport or game that\u2019s played with multiple balls at a time",
+   "seen_video_s": 97.44,
+   "answer": "Carrom",
+   "model_s": 1.47,
+   "thinking_s": 0,
+   "entered_s": 6.6,
+   "entered_video_s": 104.03,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Carrom",
+     "issued_s": 1.47,
+     "entered_s": 6.6,
+     "tool": "browser_act"
+    },
+    {
+     "answer": "Snooker",
+     "issued_s": 8.02,
+     "entered_s": 11.73,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 96.5,
+   "page_submitted_s": 106.7,
+   "page_time_used_s": 10.2,
+   "seen_after_clock_s": 0.9
+  }
+ ],
+ "final": "I finished all 7 prompts. My final score was **490** and my depth was **4,900 m**. The game showed **\"Better than 98% of today's players.\"**\n\nThe game didn't show a result for every prompt at the moment I answered. I worked out prompts 2 to 6 from the score changes and the dive-log chart, so those labels are inferred. Only prompts 1 and 7 had their result screen read directly.\n\n| # | Prompt | My answer | Result |\n|---|---|---|---|\n| 1 | Capital city of any country | Ulaanbaatar | Deep Cut, +85 pts (850 m) |\n| 2 | Rom-com movie (1000+ IMDb votes) | Management | +85 pts (Deep Cut) |\n| 3 | One-word animal starting with \"ch\" or \"sh\" | Shearwater | +85 pts (Deep Cut) |\n| 4 | Something used to scoop | Melon baller | +60 pts (Rare) |\n| 5 | A fish (non-extinct) | Dragonet | +85 pts (Deep Cut) |\n| 6 | Battle royale video game (no browser-only games) | Spellbreak | +60 pts (Rare) |\n| 7 | Sport or game played with multiple balls at a time | Snooker | Schooler, +30 pts (300 m) |\n\nOn prompt 7 my first answer, \"Carrom\", was rejected with \"no echo. try again\". I then submitted Snooker, which was accepted, and that is the one that counted.",
+ "page_answer_box_spans": [
+  [
+   17.4,
+   20.6
+  ],
+  [
+   32.8,
+   36.6
+  ],
+  [
+   46.3,
+   51.1
+  ],
+  [
+   61.8,
+   64.3
+  ],
+  [
+   72.0,
+   77.3
+  ],
+  [
+   85.8,
+   88.6
+  ],
+  [
+   96.5,
+   106.7
+  ]
+ ]
+}

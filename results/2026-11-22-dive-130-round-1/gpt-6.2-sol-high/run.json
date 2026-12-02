@@ -1,0 +1,19 @@
+{
+ "harness": "codex",
+ "model": "gpt-6.2-sol",
+ "effort": "high",
+ "cost_usd": 0.1303,
+ "turns": 13,
+ "subtype": null,
+ "duration_ms": null,
+ "final": "Completed Krillion Daily Dive #130. All seven answers scored, reaching **4,450 m** with **445 points** and beating **96% of today’s players**.",
+ "usage": {
+  "input_tokens": 265409,
+  "cached_input_tokens": 220416,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 1832,
+  "reasoning_output_tokens": 213
+ },
+ "modelUsage": null,
+ "wall_s": 166.3
+}

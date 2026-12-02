@@ -1,0 +1,19 @@
+{
+ "harness": "codex",
+ "model": "gpt-6-luna",
+ "effort": "high",
+ "cost_usd": 0.0102,
+ "turns": 20,
+ "subtype": null,
+ "duration_ms": null,
+ "final": "Daily dive complete: **510 points** at **5,100 m**.\n\nHighlights: **Ngerulmud** scored “One in a Krillion” (+100), and **TiMER** and **Chimaera** each scored “Deep Cut” (+85).",
+ "usage": {
+  "input_tokens": 561819,
+  "cached_input_tokens": 526464,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 2802,
+  "reasoning_output_tokens": 1165
+ },
+ "modelUsage": null,
+ "wall_s": 185.0
+}

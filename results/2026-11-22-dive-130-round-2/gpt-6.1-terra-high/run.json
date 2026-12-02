@@ -1,0 +1,19 @@
+{
+ "harness": "codex",
+ "model": "gpt-6.1-terra",
+ "effort": "high",
+ "cost_usd": 0.0596,
+ "turns": 18,
+ "subtype": null,
+ "duration_ms": null,
+ "final": "Completed today’s Krillion dive: **390 points**, reaching **3,900 m**. That was better than 88% of today’s players.\n\nSix answers scored 60 points each; “Customs” scored 30.",
+ "usage": {
+  "input_tokens": 477887,
+  "cached_input_tokens": 445568,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 1009,
+  "reasoning_output_tokens": 13
+ },
+ "modelUsage": null,
+ "wall_s": 158.8
+}

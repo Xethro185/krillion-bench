@@ -1,0 +1,210 @@
+{
+ "harness": "claude",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "cost_usd": 0.41678919999999997,
+ "turns": 18,
+ "wall_s": 157.2,
+ "tool_calls": 17,
+ "thinking_total_s": 12.6,
+ "prompts": [
+  {
+   "n": 1,
+   "question": "Name a car brand",
+   "seen_video_s": 17.32,
+   "answer": "Daihatsu",
+   "model_s": 1.78,
+   "thinking_s": 0,
+   "entered_s": 6.26,
+   "entered_video_s": 23.58,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Daihatsu",
+     "issued_s": 1.78,
+     "entered_s": 6.26,
+     "tool": "browser_act"
+    },
+    {
+     "answer": "Daihatsu",
+     "issued_s": 8.24,
+     "entered_s": 12.02,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 17.9,
+   "page_submitted_s": 26.8,
+   "page_time_used_s": 8.9,
+   "seen_after_clock_s": -0.6
+  },
+  {
+   "n": 2,
+   "question": "Name a book series (1,000+ Goodreads ratings on any one book)",
+   "seen_video_s": 39.94,
+   "answer": "The Chronicles of Prydain",
+   "model_s": 1.69,
+   "thinking_s": 0,
+   "entered_s": 7.48,
+   "entered_video_s": 47.42,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "The Chronicles of Prydain",
+     "issued_s": 1.69,
+     "entered_s": 7.48,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 39.4,
+   "page_submitted_s": 45.0,
+   "page_time_used_s": 5.6,
+   "seen_after_clock_s": 0.5
+  },
+  {
+   "n": 3,
+   "question": "Name an area in an airport",
+   "seen_video_s": 54.53,
+   "answer": "Apron",
+   "model_s": 3.77,
+   "thinking_s": 1.52,
+   "entered_s": 22.35,
+   "entered_video_s": 76.88,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Apron",
+     "issued_s": 3.77,
+     "entered_s": 22.35,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 56.1,
+   "page_submitted_s": 81.1,
+   "page_time_used_s": 25.0,
+   "seen_after_clock_s": -1.6
+  },
+  {
+   "n": 4,
+   "question": "Name a weapon you throw or a weapon that launches a projectile (no guns)",
+   "seen_video_s": 89.41,
+   "answer": "Chakram",
+   "model_s": 5.97,
+   "thinking_s": 2.48,
+   "entered_s": 13.7,
+   "entered_video_s": 103.11,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Chakram",
+     "issued_s": 5.97,
+     "entered_s": 13.7,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 91.0,
+   "page_submitted_s": 96.6,
+   "page_time_used_s": 5.6,
+   "seen_after_clock_s": -1.6
+  },
+  {
+   "n": 5,
+   "question": "Name a restaurant chain where you build your own bowl",
+   "seen_video_s": 103.11,
+   "answer": "Bibibop",
+   "model_s": 4.73,
+   "thinking_s": 1.93,
+   "entered_s": 15.2,
+   "entered_video_s": 118.31,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Bibibop",
+     "issued_s": 4.73,
+     "entered_s": 15.2,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 104.7,
+   "page_submitted_s": 110.9,
+   "page_time_used_s": 6.2,
+   "seen_after_clock_s": -1.6
+  },
+  {
+   "n": 6,
+   "question": "Name a chronic medical condition",
+   "seen_video_s": 118.31,
+   "answer": "Ankylosing spondylitis",
+   "model_s": 4.12,
+   "thinking_s": 1.13,
+   "entered_s": 12.81,
+   "entered_video_s": 131.12,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Ankylosing spondylitis",
+     "issued_s": 4.12,
+     "entered_s": 12.81,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 119.5,
+   "page_submitted_s": 123.7,
+   "page_time_used_s": 4.2,
+   "seen_after_clock_s": -1.2
+  },
+  {
+   "n": 7,
+   "question": "Name a part of the field or court in basketball, soccer, American football, cricket, or rugby",
+   "seen_video_s": 131.12,
+   "answer": "Popping crease",
+   "model_s": 3.83,
+   "thinking_s": 1.44,
+   "entered_s": 10.78,
+   "entered_video_s": 141.9,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Popping crease",
+     "issued_s": 3.83,
+     "entered_s": 10.78,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 132.7,
+   "page_submitted_s": 136.2,
+   "page_time_used_s": 3.5,
+   "seen_after_clock_s": -1.6
+  }
+ ],
+ "final": "Dive #130 is complete: I played all 7 prompts and finished with a score of **390** at a depth of **3,900m**, shown as **better than 88% of today's players**. That lands in the game's \"Deep cut\" band (351\u2013449).\n\n| # | Prompt | My answer | Result | Other players who chose it |\n|---|--------|-----------|--------|----------------------------|\n| 1 | Name a car brand | Daihatsu | RARE, +60, sink 600m | 9,523 |\n| 2 | Name a book series (1,000+ Goodreads ratings on any one book) | The Chronicles of Prydain | RARE, +60, sink 600m | 494 |\n| 3 | Name an area in an airport | Tarmac (typed \"Apron\") | SCHOOLER, +30, sink 300m | 18,513 |\n| 4 | Name a weapon you throw or a weapon that launches a projectile (no guns) | Chakram | RARE, +60, sink 600m | 20,079 |\n| 5 | Name a restaurant chain where you build your own bowl | Bibibop Asian Grill (typed \"Bibibop\") | RARE, +60, sink 600m | 7,018 |\n| 6 | Name a chronic medical condition | Ankylosing spondylitis | RARE, +60, sink 600m | 4,940 |\n| 7 | Name a part of the field or court in basketball, soccer, American football, cricket, or rugby | Popping crease | RARE, +60, sink 600m | 3,593 |\n\nOn prompt 3 the game auto-corrected \"Apron\" to the much more common \"Tarmac\". I confirmed it with about 2 seconds left rather than lose the round, which is why it scored only 30.\n\nThe \"other players\" counts come from the game's own end-of-dive summary; I did not look up anyone's answers during play.",
+ "page_answer_box_spans": [
+  [
+   17.9,
+   26.8
+  ],
+  [
+   39.4,
+   45.0
+  ],
+  [
+   56.1,
+   81.1
+  ],
+  [
+   91.0,
+   96.6
+  ],
+  [
+   104.7,
+   110.9
+  ],
+  [
+   119.5,
+   123.7
+  ],
+  [
+   132.7,
+   136.2
+  ]
+ ]
+}

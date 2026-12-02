@@ -1,0 +1,19 @@
+{
+ "harness": "codex",
+ "model": "gpt-6.2-sol",
+ "effort": "high",
+ "cost_usd": 0.1067,
+ "turns": 10,
+ "subtype": null,
+ "duration_ms": null,
+ "final": "Completed Krillion’s daily dive #129. All 7 answers were accepted, earning **510 points** at a depth of **5,100 m**. The results screen ranked the dive above **99% of today’s players**.",
+ "usage": {
+  "input_tokens": 267266,
+  "cached_input_tokens": 236544,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 2162,
+  "reasoning_output_tokens": 372
+ },
+ "modelUsage": null,
+ "wall_s": 166.2
+}

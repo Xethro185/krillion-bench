@@ -1,0 +1,204 @@
+{
+ "harness": "codex",
+ "model": "gpt-6.2-astra",
+ "effort": "high",
+ "cost_usd": 0.4255,
+ "turns": 15,
+ "wall_s": 154.8,
+ "tool_calls": 14,
+ "thinking_total_s": 0,
+ "prompts": [
+  {
+   "n": 1,
+   "question": "Name a car brand",
+   "seen_video_s": 21.09,
+   "answer": "Koenigsegg",
+   "model_s": 7.89,
+   "thinking_s": 0,
+   "entered_s": 10.48,
+   "entered_video_s": 31.57,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Koenigsegg",
+     "issued_s": 7.89,
+     "entered_s": 10.48,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 22.3,
+   "page_submitted_s": 30.4,
+   "page_time_used_s": 8.1,
+   "seen_after_clock_s": -1.2
+  },
+  {
+   "n": 2,
+   "question": "Name a book series (1,000+ Goodreads ratings on any one book)",
+   "seen_video_s": 43.49,
+   "answer": "The Books of the Raksura",
+   "model_s": 4.94,
+   "thinking_s": 0,
+   "entered_s": 12.73,
+   "entered_video_s": 56.22,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "The Books of the Raksura",
+     "issued_s": 4.94,
+     "entered_s": 12.73,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 45.0,
+   "page_submitted_s": 49.8,
+   "page_time_used_s": 4.8,
+   "seen_after_clock_s": -1.5
+  },
+  {
+   "n": 3,
+   "question": "Name an area in an airport",
+   "seen_video_s": 56.22,
+   "answer": "Run-up pad",
+   "model_s": 5.21,
+   "thinking_s": 0,
+   "entered_s": 17.04,
+   "entered_video_s": 73.25,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Run-up pad",
+     "issued_s": 5.21,
+     "entered_s": 17.04,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 58.6,
+   "page_submitted_s": 83.6,
+   "page_time_used_s": 25.0,
+   "seen_after_clock_s": -2.4
+  },
+  {
+   "n": 4,
+   "question": "Name a weapon you throw or a weapon that launches a projectile (no guns)",
+   "seen_video_s": 90.62,
+   "answer": "Kpinga",
+   "model_s": 5.74,
+   "thinking_s": 0,
+   "entered_s": 14.23,
+   "entered_video_s": 104.86,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Kpinga",
+     "issued_s": 5.74,
+     "entered_s": 14.23,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 93.0,
+   "page_submitted_s": 97.7,
+   "page_time_used_s": 4.7,
+   "seen_after_clock_s": -2.4
+  },
+  {
+   "n": 5,
+   "question": "Name a restaurant chain where you build your own bowl",
+   "seen_video_s": 104.86,
+   "answer": "Mahana Fresh",
+   "model_s": 3.03,
+   "thinking_s": 0,
+   "entered_s": 10.8,
+   "entered_video_s": 115.65,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Mahana Fresh",
+     "issued_s": 3.03,
+     "entered_s": 10.8,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 106.3,
+   "page_submitted_s": 109.2,
+   "page_time_used_s": 2.9,
+   "seen_after_clock_s": -1.4
+  },
+  {
+   "n": 6,
+   "question": "Name a chronic medical condition",
+   "seen_video_s": 115.65,
+   "answer": "Alkaptonuria",
+   "model_s": 4.58,
+   "thinking_s": 0,
+   "entered_s": 12.26,
+   "entered_video_s": 127.91,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Alkaptonuria",
+     "issued_s": 4.58,
+     "entered_s": 12.26,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 117.9,
+   "page_submitted_s": 121.5,
+   "page_time_used_s": 3.6,
+   "seen_after_clock_s": -2.2
+  },
+  {
+   "n": 7,
+   "question": "Name a part of the field or court in basketball, soccer, American football, cricket, or rugby",
+   "seen_video_s": 127.91,
+   "answer": "Return crease",
+   "model_s": 5.2,
+   "thinking_s": 0,
+   "entered_s": 10.56,
+   "entered_video_s": 138.47,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Return crease",
+     "issued_s": 5.2,
+     "entered_s": 10.56,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 130.2,
+   "page_submitted_s": 134.3,
+   "page_time_used_s": 4.1,
+   "seen_after_clock_s": -2.3
+  }
+ ],
+ "final": "Completed Krillion Daily Dive #130 with **570/700 points**, reaching **5,700 m** and beating **99.71% of today\u2019s players**.\n\nSix of seven answers earned *Deep Cut*. The rarest was *The Books of the Raksura*, chosen by just 86 other players.",
+ "page_answer_box_spans": [
+  [
+   22.3,
+   30.4
+  ],
+  [
+   45.0,
+   49.8
+  ],
+  [
+   58.6,
+   83.6
+  ],
+  [
+   93.0,
+   97.7
+  ],
+  [
+   106.3,
+   109.2
+  ],
+  [
+   117.9,
+   121.5
+  ],
+  [
+   130.2,
+   134.3
+  ]
+ ]
+}

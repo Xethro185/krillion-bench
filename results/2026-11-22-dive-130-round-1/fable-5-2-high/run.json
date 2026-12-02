@@ -1,0 +1,63 @@
+{
+ "harness": "claude",
+ "model": "claude-fable-5-2",
+ "effort": "high",
+ "cost_usd": 0.5600243999999999,
+ "turns": 19,
+ "subtype": "success",
+ "duration_ms": 152860,
+ "final": "Dive #130 is complete: final score **415**, depth **4,150m**, **better than 92% of today's players** (the \"Deep cut\" bearing, 351–449).\n\n| # | Prompt | My answer | Result |\n|---|--------|-----------|--------|\n| 1 | Name a car brand | Daihatsu | RARE, +60 (8,423 other players chose this) |\n| 2 | Name a book series (1,000+ Goodreads ratings on any one book) | The Chronicles of Prydain | RARE, +60 (455 others) |\n| 3 | Name an area in an airport | Tarmac | SCHOOLER, +30 (17,049 others) |\n| 4 | Name a weapon you throw or a weapon that launches a projectile (no guns) | Plumbata | DEEP CUT, +85 (627 others) |\n| 5 | Name a restaurant chain where you build your own bowl | Genghis Grill | RARE, +60 (3,668 others) |\n| 6 | Name a chronic medical condition | Sarcoidosis | RARE, +60 (1,395 others) |\n| 7 | Name a part of the field or court in basketball, soccer, American football, cricket, or rugby | Popping crease | RARE, +60 (3,193 others) |\n\nOn prompt 3 I typed \"Apron\", but the game auto-corrected it to \"Tarmac\". With only a few seconds left on the timer I confirmed it rather than risk a timeout, which is why that round scored lowest.\n\nI played all seven prompts myself and did not look up other players' answers; the counts above are from the game's own end-of-dive summary.",
+ "usage": {
+  "input_tokens": 38,
+  "cache_creation_input_tokens": 20358,
+  "cache_read_input_tokens": 248762,
+  "output_tokens": 6439,
+  "output_tokens_details": {
+   "thinking_tokens": 1477
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 8138,
+   "ephemeral_5m_input_tokens": 12220
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 536,
+    "cache_read_input_tokens": 18807,
+    "cache_creation_input_tokens": 1551,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 1551,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-fable-5-2": {
+   "inputTokens": 38,
+   "outputTokens": 6439,
+   "cacheReadInputTokens": 248762,
+   "cacheCreationInputTokens": 20358,
+   "webSearchRequests": 0,
+   "costUSD": 0.5600243999999999,
+   "contextWindow": 200000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1477,
+   "cacheCreationEphemeral5mInputTokens": 12220,
+   "cacheCreationEphemeral1hInputTokens": 8138,
+   "canonicalModel": "claude-fable-5-2",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "wall_s": 155.6
+}

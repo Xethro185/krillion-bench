@@ -1,0 +1,63 @@
+{
+ "harness": "claude",
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "cost_usd": 0.2073874,
+ "turns": 21,
+ "subtype": "success",
+ "duration_ms": 185526,
+ "final": "I played all 7 prompts of Daily Dive #130. I finished with a score of **390** at a depth of **3,900m**, which the game says is **better than 88% of today's players**. On the game's scale, 351–449 is the \"Deep cut\" band.\n\n| # | Prompt | My answer | Result |\n|---|---|---|---|\n| 1 | Name a car brand | Lancia | RARE, +60 (4,467 other players chose it) |\n| 2 | Name a book series (1,000+ Goodreads ratings on any one book) | The Belgariad, accepted as \"Belgariad\" | RARE, +60 (761 others) |\n| 3 | Name an area in an airport | apron, recorded as \"Tarmac\" | SCHOOLER, +30 (18,400 others) |\n| 4 | Name a weapon you throw or a weapon that launches a projectile (no guns) | Atlatl | RARE, +60 (18,701 others) |\n| 5 | Name a restaurant chain where you build your own bowl | Genghis Grill | RARE, +60 (3,833 others) |\n| 6 | Name a chronic medical condition | Sarcoidosis | RARE, +60 (1,568 others) |\n| 7 | Name a part of the field or court in basketball, soccer, American football, cricket, or rugby | Popping crease | RARE, +60 (3,565 others) |\n\nOn prompt 3 the game changed my answer \"apron\" to \"Tarmac\" on its own and scored it as the more common answer. That's why it was the only prompt to get 30 instead of 60.\n\nOn prompt 4, even though 18,701 other players gave \"Atlatl\", it was still scored as RARE.\n\nI didn't look at anyone else's answers before submitting. The player counts above are from the summary the game shows after the dive ends.",
+ "usage": {
+  "input_tokens": 42,
+  "cache_creation_input_tokens": 13814,
+  "cache_read_input_tokens": 254032,
+  "output_tokens": 3797,
+  "output_tokens_details": {
+   "thinking_tokens": 388
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 3801,
+   "ephemeral_5m_input_tokens": 10013
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 639,
+    "cache_read_input_tokens": 16299,
+    "cache_creation_input_tokens": 1868,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 1868,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-opus-5-5": {
+   "inputTokens": 42,
+   "outputTokens": 3797,
+   "cacheReadInputTokens": 254032,
+   "cacheCreationInputTokens": 13814,
+   "webSearchRequests": 0,
+   "costUSD": 0.2073874,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 388,
+   "cacheCreationEphemeral5mInputTokens": 10013,
+   "cacheCreationEphemeral1hInputTokens": 3801,
+   "canonicalModel": "claude-opus-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "wall_s": 188.1
+}

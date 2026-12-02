@@ -1,0 +1,204 @@
+{
+ "harness": "codex",
+ "model": "gpt-6.1-terra",
+ "effort": "high",
+ "cost_usd": 0.0596,
+ "turns": 18,
+ "wall_s": 158.8,
+ "tool_calls": 17,
+ "thinking_total_s": 0,
+ "prompts": [
+  {
+   "n": 1,
+   "question": "Name a car brand",
+   "seen_video_s": 21.33,
+   "answer": "Koenigsegg",
+   "model_s": 2.25,
+   "thinking_s": 0,
+   "entered_s": 5.74,
+   "entered_video_s": 27.07,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Koenigsegg",
+     "issued_s": 2.25,
+     "entered_s": 5.74,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 19.1,
+   "page_submitted_s": 24.9,
+   "page_time_used_s": 5.8,
+   "seen_after_clock_s": 2.2
+  },
+  {
+   "n": 2,
+   "question": "Name a book series (1,000+ Goodreads ratings on any one book)",
+   "seen_video_s": 38.14,
+   "answer": "The Chronicles of Prydain",
+   "model_s": 4.11,
+   "thinking_s": 0,
+   "entered_s": 16.56,
+   "entered_video_s": 54.69,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "The Chronicles of Prydain",
+     "issued_s": 4.11,
+     "entered_s": 16.56,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 40.4,
+   "page_submitted_s": 45.5,
+   "page_time_used_s": 5.1,
+   "seen_after_clock_s": -2.3
+  },
+  {
+   "n": 3,
+   "question": "Name an area in an airport",
+   "seen_video_s": 59.32,
+   "answer": "customs",
+   "model_s": 2.47,
+   "thinking_s": 0,
+   "entered_s": 13.43,
+   "entered_video_s": 72.75,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "customs",
+     "issued_s": 2.47,
+     "entered_s": 13.43,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 61.7,
+   "page_submitted_s": 65.1,
+   "page_time_used_s": 3.4,
+   "seen_after_clock_s": -2.4
+  },
+  {
+   "n": 4,
+   "question": "Name a weapon you throw or a weapon that launches a projectile (no guns)",
+   "seen_video_s": 79.05,
+   "answer": "atlatl",
+   "model_s": 2.47,
+   "thinking_s": 0,
+   "entered_s": 12.64,
+   "entered_video_s": 91.69,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "atlatl",
+     "issued_s": 2.47,
+     "entered_s": 12.64,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 80.7,
+   "page_submitted_s": 83.9,
+   "page_time_used_s": 3.2,
+   "seen_after_clock_s": -1.7
+  },
+  {
+   "n": 5,
+   "question": "Name a restaurant chain where you build your own bowl",
+   "seen_video_s": 96.5,
+   "answer": "Moe\u2019s Southwest Grill",
+   "model_s": 2.48,
+   "thinking_s": 0,
+   "entered_s": 14.88,
+   "entered_video_s": 111.38,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Moe\u2019s Southwest Grill",
+     "issued_s": 2.48,
+     "entered_s": 14.88,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 98.8,
+   "page_submitted_s": 102.2,
+   "page_time_used_s": 3.4,
+   "seen_after_clock_s": -2.3
+  },
+  {
+   "n": 6,
+   "question": "Name a chronic medical condition",
+   "seen_video_s": 116.46,
+   "answer": "ankylosing spondylitis",
+   "model_s": 2.5,
+   "thinking_s": 0,
+   "entered_s": 13.31,
+   "entered_video_s": 129.76,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "ankylosing spondylitis",
+     "issued_s": 2.5,
+     "entered_s": 13.31,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 118.7,
+   "page_submitted_s": 122.1,
+   "page_time_used_s": 3.4,
+   "seen_after_clock_s": -2.2
+  },
+  {
+   "n": 7,
+   "question": "Name a part of the field or court in basketball, soccer, American football, cricket, or rugby",
+   "seen_video_s": 134.93,
+   "answer": "crease",
+   "model_s": 2.35,
+   "thinking_s": 0,
+   "entered_s": 13.2,
+   "entered_video_s": 148.13,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "crease",
+     "issued_s": 2.35,
+     "entered_s": 13.2,
+     "tool": "browser_script"
+    }
+   ],
+   "page_clock_start_s": 136.9,
+   "page_submitted_s": 140.5,
+   "page_time_used_s": 3.6,
+   "seen_after_clock_s": -2.0
+  }
+ ],
+ "final": "Completed today\u2019s Krillion dive: **390 points**, reaching **3,900 m**. That was better than 88% of today\u2019s players.\n\nSix answers scored 60 points each; \u201cCustoms\u201d scored 30.",
+ "page_answer_box_spans": [
+  [
+   19.1,
+   24.9
+  ],
+  [
+   40.4,
+   45.5
+  ],
+  [
+   61.7,
+   65.1
+  ],
+  [
+   80.7,
+   83.9
+  ],
+  [
+   98.8,
+   102.2
+  ],
+  [
+   118.7,
+   122.1
+  ],
+  [
+   136.9,
+   140.5
+  ]
+ ]
+}

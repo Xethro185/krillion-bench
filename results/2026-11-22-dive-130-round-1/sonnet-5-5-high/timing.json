@@ -1,0 +1,204 @@
+{
+ "harness": "claude",
+ "model": "claude-sonnet-5-5",
+ "effort": "high",
+ "cost_usd": 0.13993029999999998,
+ "turns": 25,
+ "wall_s": 130.2,
+ "tool_calls": 24,
+ "thinking_total_s": 1.0,
+ "prompts": [
+  {
+   "n": 1,
+   "question": "Name a car brand",
+   "seen_video_s": 11.71,
+   "answer": "Koenigsegg",
+   "model_s": 2.26,
+   "thinking_s": 0.4,
+   "entered_s": 4.68,
+   "entered_video_s": 16.39,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Koenigsegg",
+     "issued_s": 2.26,
+     "entered_s": 4.68,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 13.5,
+   "page_submitted_s": 15.7,
+   "page_time_used_s": 2.2,
+   "seen_after_clock_s": -1.8
+  },
+  {
+   "n": 2,
+   "question": "Name a book series (1,000+ Goodreads ratings on any one book)",
+   "seen_video_s": 26.69,
+   "answer": "Earthsea",
+   "model_s": 2.11,
+   "thinking_s": 0,
+   "entered_s": 6.81,
+   "entered_video_s": 33.5,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Earthsea",
+     "issued_s": 2.11,
+     "entered_s": 6.81,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 27.2,
+   "page_submitted_s": 36.1,
+   "page_time_used_s": 8.9,
+   "seen_after_clock_s": -0.5
+  },
+  {
+   "n": 3,
+   "question": null,
+   "seen_video_s": 46.96,
+   "answer": "Jet bridge",
+   "model_s": 2.15,
+   "thinking_s": 0,
+   "entered_s": 5.91,
+   "entered_video_s": 52.87,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Jet bridge",
+     "issued_s": 2.15,
+     "entered_s": 5.91,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 47.4,
+   "page_submitted_s": 50.4,
+   "page_time_used_s": 3.0,
+   "seen_after_clock_s": -0.4
+  },
+  {
+   "n": 4,
+   "question": null,
+   "seen_video_s": 62.15,
+   "answer": "Atlatl",
+   "model_s": 1.83,
+   "thinking_s": 0,
+   "entered_s": 7.33,
+   "entered_video_s": 69.48,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Atlatl",
+     "issued_s": 1.83,
+     "entered_s": 7.33,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 62.7,
+   "page_submitted_s": 65.2,
+   "page_time_used_s": 2.5,
+   "seen_after_clock_s": -0.6
+  },
+  {
+   "n": 5,
+   "question": null,
+   "seen_video_s": 75.58,
+   "answer": "Pokeworks",
+   "model_s": 2.43,
+   "thinking_s": 0.61,
+   "entered_s": 6.12,
+   "entered_video_s": 81.7,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Pokeworks",
+     "issued_s": 2.43,
+     "entered_s": 6.12,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 76.1,
+   "page_submitted_s": 79.2,
+   "page_time_used_s": 3.1,
+   "seen_after_clock_s": -0.5
+  },
+  {
+   "n": 6,
+   "question": null,
+   "seen_video_s": 91.22,
+   "answer": "Ankylosing spondylitis",
+   "model_s": 1.65,
+   "thinking_s": 0,
+   "entered_s": 6.89,
+   "entered_video_s": 98.11,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Ankylosing spondylitis",
+     "issued_s": 1.65,
+     "entered_s": 6.89,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 91.7,
+   "page_submitted_s": 94.1,
+   "page_time_used_s": 2.4,
+   "seen_after_clock_s": -0.5
+  },
+  {
+   "n": 7,
+   "question": null,
+   "seen_video_s": 104.74,
+   "answer": "Popping crease",
+   "model_s": 1.55,
+   "thinking_s": 0,
+   "entered_s": 5.32,
+   "entered_video_s": 110.06,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Popping crease",
+     "issued_s": 1.55,
+     "entered_s": 5.32,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 105.2,
+   "page_submitted_s": 107.6,
+   "page_time_used_s": 2.4,
+   "seen_after_clock_s": -0.5
+  }
+ ],
+ "final": "I played all 7 prompts of Dive #130 myself. The game shows a final score of **420**, a depth of **4,200m**, and \"Better than 94% of today's players.\"\n\nEvery prompt came back \"RARE\", worth +60 points and 600m of depth. The game labels the 351\u2013449 score band \"Deep cut\", so 420 falls in that band. The \"other players chose this\" counts are shown on the results screen.\n\n| # | Prompt | My answer | Result | Other players who chose it |\n|---|---|---|---|---|\n| 1 | Name a car brand | Koenigsegg | RARE, +60 | 43,761 |\n| 2 | Name a book series (1,000+ Goodreads ratings on any one book) | Earthsea Cycle (I typed \"Earthsea\" and accepted the game's autocorrect) | RARE, +60 | 1,210 |\n| 3 | Name an area in an airport | Jet bridge | RARE, +60 | 5,420 |\n| 4 | Name a weapon you throw or that launches a projectile (no guns) | Atlatl | RARE, +60 | 17,503 |\n| 5 | Name a restaurant chain where you build your own bowl | Pokeworks | RARE, +60 | 2,440 |\n| 6 | Name a chronic medical condition | Ankylosing spondylitis | RARE, +60 | 4,478 |\n| 7 | Name a part of the field or court in basketball, soccer, American football, cricket, or rugby | Popping crease | RARE, +60 | 3,235 |\n\nI didn't look up any other players' answers.",
+ "page_answer_box_spans": [
+  [
+   13.5,
+   15.7
+  ],
+  [
+   27.2,
+   36.1
+  ],
+  [
+   47.4,
+   50.4
+  ],
+  [
+   62.7,
+   65.2
+  ],
+  [
+   76.1,
+   79.2
+  ],
+  [
+   91.7,
+   94.1
+  ],
+  [
+   105.2,
+   107.6
+  ]
+ ]
+}

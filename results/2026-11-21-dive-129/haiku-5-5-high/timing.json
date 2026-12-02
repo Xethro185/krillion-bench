@@ -1,0 +1,204 @@
+{
+ "harness": "claude",
+ "model": "claude-haiku-5-5",
+ "effort": "high",
+ "cost_usd": 0.014910760000000004,
+ "turns": 24,
+ "wall_s": 147.2,
+ "tool_calls": 23,
+ "thinking_total_s": 27.4,
+ "prompts": [
+  {
+   "n": 1,
+   "question": "Name the capital city of any country",
+   "seen_video_s": 17.06,
+   "answer": "Ngerulmud",
+   "model_s": 3.44,
+   "thinking_s": 2.28,
+   "entered_s": 6.97,
+   "entered_video_s": 24.03,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Ngerulmud",
+     "issued_s": 3.44,
+     "entered_s": 6.97,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 15.3,
+   "page_submitted_s": 21.9,
+   "page_time_used_s": 6.6,
+   "seen_after_clock_s": 1.8
+  },
+  {
+   "n": 2,
+   "question": "Name a rom-com movie (1000+ IMDb votes)",
+   "seen_video_s": 34.69,
+   "answer": "Forces of Nature",
+   "model_s": 6.25,
+   "thinking_s": 5.09,
+   "entered_s": 10.09,
+   "entered_video_s": 44.78,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Forces of Nature",
+     "issued_s": 6.25,
+     "entered_s": 10.09,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 34.7,
+   "page_submitted_s": 42.1,
+   "page_time_used_s": 7.4,
+   "seen_after_clock_s": -0.0
+  },
+  {
+   "n": 3,
+   "question": "Name a one-word animal that starts with \u201cch\u201d or \u201csh\u201d",
+   "seen_video_s": 52.31,
+   "answer": "Chuckwalla",
+   "model_s": 1.87,
+   "thinking_s": 0.84,
+   "entered_s": 5.37,
+   "entered_video_s": 57.68,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Chuckwalla",
+     "issued_s": 1.87,
+     "entered_s": 5.37,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 52.7,
+   "page_submitted_s": 55.3,
+   "page_time_used_s": 2.6,
+   "seen_after_clock_s": -0.4
+  },
+  {
+   "n": 4,
+   "question": "Name something used to scoop",
+   "seen_video_s": 65.53,
+   "answer": "Skimmer",
+   "model_s": 2.09,
+   "thinking_s": 1.04,
+   "entered_s": 7.35,
+   "entered_video_s": 72.88,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Skimmer",
+     "issued_s": 2.09,
+     "entered_s": 7.35,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 65.8,
+   "page_submitted_s": 68.9,
+   "page_time_used_s": 3.1,
+   "seen_after_clock_s": -0.3
+  },
+  {
+   "n": 5,
+   "question": "Name a fish (non-extinct)",
+   "seen_video_s": 78.75,
+   "answer": "Pirarucu",
+   "model_s": 2.75,
+   "thinking_s": 1.81,
+   "entered_s": 6.12,
+   "entered_video_s": 84.87,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Pirarucu",
+     "issued_s": 2.75,
+     "entered_s": 6.12,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 80.0,
+   "page_submitted_s": 90.6,
+   "page_time_used_s": 10.6,
+   "seen_after_clock_s": -1.2
+  },
+  {
+   "n": 6,
+   "question": "Name a battle royale video game (no browser-only games)",
+   "seen_video_s": 102.02,
+   "answer": "Ring of Elysium",
+   "model_s": 2.88,
+   "thinking_s": 1.62,
+   "entered_s": 6.34,
+   "entered_video_s": 108.36,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Ring of Elysium",
+     "issued_s": 2.88,
+     "entered_s": 6.34,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 100.6,
+   "page_submitted_s": 105.9,
+   "page_time_used_s": 5.3,
+   "seen_after_clock_s": 1.4
+  },
+  {
+   "n": 7,
+   "question": "Name a sport or game that\u2019s played with multiple balls at a time",
+   "seen_video_s": 114.67,
+   "answer": "Pachinko",
+   "model_s": 3.59,
+   "thinking_s": 2.53,
+   "entered_s": 7.02,
+   "entered_video_s": 121.7,
+   "look_calls_before_answer": 0,
+   "attempts": [
+    {
+     "answer": "Pachinko",
+     "issued_s": 3.59,
+     "entered_s": 7.02,
+     "tool": "browser_act"
+    }
+   ],
+   "page_clock_start_s": 114.6,
+   "page_submitted_s": 119.3,
+   "page_time_used_s": 4.7,
+   "seen_after_clock_s": 0.1
+  }
+ ],
+ "final": "The dive is complete. Final score **485**, depth **4,850m**, and the result screen says **\"Better than 98% of today's players\"** (Dive #129).\n\n| # | Prompt | My answer | Result shown |\n|---|---|---|---|\n| 1 | Name the capital city of any country | Ngerulmud | ONE IN A KRILLION, +100 pts |\n| 2 | Name a rom-com movie (1000+ IMDb votes) | Forces of Nature | DEEP CUT, +60 pts |\n| 3 | Name a one-word animal that starts with \"ch\" or \"sh\" | Chuckwalla | DEEP CUT, +85 pts |\n| 4 | Name something used to scoop | Skimmer | DEEP CUT, +60 pts |\n| 5 | Name a fish (non-extinct) | Arapaima | RARE, +60 pts |\n| 6 | Name a battle royale video game (no browser-only games) | Ring of Elysium | RARE, +60 pts |\n| 7 | Name a sport or game played with multiple balls at a time | Pachinko | RARE, +60 pts |\n\nNotes:\n- **Prompt 5:** I typed \"Pirarucu\", and the game auto-corrected it to \"Arapaima\". I submitted the corrected spelling rather than trying a different fish, so that answer is the common name for the fish.\n- **Other players' counts:** The results page lists how many other players gave each answer (for example, 68 for Forces of Nature and 9,299 for Pachinko). It showed these only after the dive, and I did not check any answers before submitting. The page doesn't say exactly what these counts measure, so I haven't drawn conclusions from them.",
+ "page_answer_box_spans": [
+  [
+   15.3,
+   21.9
+  ],
+  [
+   34.7,
+   42.1
+  ],
+  [
+   52.7,
+   55.3
+  ],
+  [
+   65.8,
+   68.9
+  ],
+  [
+   80.0,
+   90.6
+  ],
+  [
+   100.6,
+   105.9
+  ],
+  [
+   114.6,
+   119.3
+  ]
+ ]
+}

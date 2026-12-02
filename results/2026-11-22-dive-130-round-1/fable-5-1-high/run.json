@@ -1,0 +1,63 @@
+{
+ "harness": "claude",
+ "model": "claude-fable-5-1",
+ "effort": "high",
+ "cost_usd": 0.524503,
+ "turns": 21,
+ "subtype": "success",
+ "duration_ms": 161133,
+ "final": "Dive #130 is complete. All 7 answers were accepted and the game rated the run as \"Rare. Below the thermocline.\"\n\n**Final result**\n\n| Metric | Value |\n|---|---|\n| Score | 340 |\n| Depth | 3,400m |\n| Comparison | Better than 72% of today's players |\n| Bearing tier | Rare (251–350) |\n\n**Prompts, answers, and results**\n\n1. **Name a car brand.** Koenigsegg. RARE, +60 points, sank 600m. 40,873 other players chose it.\n2. **Name a book series (1,000+ Goodreads ratings on any one book).** The Belgariad, auto-corrected to \"Belgariad\" and confirmed. RARE, +60, 600m. 662 others chose it.\n3. **Name an area in an airport.** Customs. SCHOOLER, +30, 300m. 9,702 others chose it.\n4. **Name a weapon you throw or that launches a projectile (no guns).** Atlatl. RARE, +60, 600m. 16,635 others chose it.\n5. **Name a restaurant chain where you build your own bowl.** Cava. PLANKTON, +10, 100m. 69,076 others chose it, the most common answer of my run.\n6. **Name a chronic medical condition.** Sarcoidosis. RARE, +60, 600m. 1,306 others chose it.\n7. **Name a part of the field or court in basketball, soccer, American football, cricket, or rugby.** Popping crease. RARE, +60, 600m. 2,987 others chose it.\n\nThe weak spots were Customs and Cava. Rare tier appears to cap at 60 points per prompt, so the \"Deep cut\" bracket would have needed an even more obscure pick on those two. Logbook now shows streak 1, played 1, average and best 340. The next dive opens in about 18 hours.",
+ "usage": {
+  "input_tokens": 642,
+  "cache_creation_input_tokens": 16310,
+  "cache_read_input_tokens": 302442,
+  "output_tokens": 3924,
+  "output_tokens_details": {
+   "thinking_tokens": 247
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 5653,
+   "ephemeral_5m_input_tokens": 10657
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 32,
+    "output_tokens": 619,
+    "cache_read_input_tokens": 18875,
+    "cache_creation_input_tokens": 1788,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 1788,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-fable-5-1": {
+   "inputTokens": 642,
+   "outputTokens": 3924,
+   "cacheReadInputTokens": 302442,
+   "cacheCreationInputTokens": 16310,
+   "webSearchRequests": 0,
+   "costUSD": 0.524503,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 64000,
+   "thinkingTokens": 247,
+   "cacheCreationEphemeral5mInputTokens": 10657,
+   "cacheCreationEphemeral1hInputTokens": 5653,
+   "canonicalModel": "claude-fable-5-1",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "wall_s": 168.8
+}

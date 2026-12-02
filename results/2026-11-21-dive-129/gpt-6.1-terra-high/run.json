@@ -1,0 +1,19 @@
+{
+ "harness": "codex",
+ "model": "gpt-6.1-terra",
+ "effort": "high",
+ "cost_usd": 0.0499,
+ "turns": 18,
+ "subtype": null,
+ "duration_ms": null,
+ "final": "Completed today’s dive: **560 points**, reaching **5,600 m**. The game ranked the result above **99.61%** of today’s players. All seven answers were accepted.",
+ "usage": {
+  "input_tokens": 454600,
+  "cached_input_tokens": 432512,
+  "cache_write_input_tokens": 0,
+  "output_tokens": 1239,
+  "reasoning_output_tokens": 232
+ },
+ "modelUsage": null,
+ "wall_s": 174.8
+}
