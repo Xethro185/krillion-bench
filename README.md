@@ -61,13 +61,19 @@ Seven runs on a different set of prompts: one per model, plus a second GPT-6.2 S
 
 The dive changes every day, so compare models on the same day's dive. Past dives are in Krillion's archive, which is a paid unlock.
 
+### What works today
+
+The results above used StateSync's browser tools, and to reproduce those exact numbers you need them. They are not in the public StateSync download yet. They are coming in the next few days, and until then the standalone server the harness uses (`statesync_mcp.exe`) isn't available either.
+
+You can still run the bench without StateSync. The harness runs on Windows with [Claude in Chrome](https://claude.ai/chrome) (`--harness cic`) or with Codex's Chrome plugin (`--harness codex-chrome`). Scores will differ a little and cost more, as in the [own browser tools comparison](results/2026-11-22-dive-130-own-browser-tools/README.md). On macOS or Linux there is no harness, but you can play a dive yourself and have an agent drive it by hand.
+
 ### By hand
 
-1. Install [StateSync](https://statesync.net) and open Claude Code, Codex or another agent in a StateSync terminal.
+1. Open Claude Code, Codex or another agent with a browser tool: Claude in Chrome, or StateSync once its browser tools are released.
 2. Set the model to high effort and paste the prompt from [PROMPT.md](PROMPT.md).
 3. Read the score and percentile off the game's end screen.
 
-This gives the same task and browser tools, but your agent will have its usual tools and settings too. Use the harness below for a controlled run.
+This gives the same task, but your agent will have its usual tools and settings too. Use the harness below for a controlled run.
 
 ### With the harness
 
@@ -79,7 +85,7 @@ You need:
 - Python 3.11 or newer with `numpy` (`pip install -r requirements.txt`).
 - `ffmpeg` on your PATH.
 - Claude Code (`claude`) and/or Codex (`codex`), signed in.
-- For StateSync runs, the StateSync browser tools as a standalone MCP server, `statesync_mcp.exe`. It isn't publicly available yet, so open an issue if you'd like it. Put it at `harness/bin/statesync_mcp.exe`, or set `KRILLION_MCP_SERVER` to its path. The Claude in Chrome harness (`--harness cic`) doesn't need it.
+- For StateSync runs, the StateSync browser tools as a standalone MCP server, `statesync_mcp.exe`. It isn't publicly available yet, so open an issue if you'd like it. Once you have it, put it at `harness/bin/statesync_mcp.exe`, or set `KRILLION_MCP_SERVER` to its path. The Claude in Chrome harness (`--harness cic`) doesn't need it.
 
 Play one run, then measure it:
 
