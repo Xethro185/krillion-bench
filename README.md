@@ -8,7 +8,9 @@ Krillion Bench has a model play a whole dive by itself in a real Chrome window, 
 
 The bench was built and run by the team behind [StateSync](https://statesync.net), whose browser tools the models used.
 
-[Watch nine models play the same dive](media/nine-models.mp4) (62 s, sped up, a 12 MB download because GitHub can't play it in the page).
+https://github.com/user-attachments/assets/c786e29c-f372-4a84-91ca-1bab839a7414
+
+Nine models playing the same dive, 62 s, sped up. [Full quality file](media/nine-models.mp4), 12 MB.
 
 ## Results: dive #130, 22 Nov 2026
 
