@@ -8,7 +8,7 @@ Krillion Bench has a model play a whole dive by itself in a real Chrome window, 
 
 The bench was built and run by the team behind [StateSync](https://statesync.net), whose browser tools the models used.
 
-[Watch nine models play the same dive](media/nine-models.mp4) (62 s, sped up).
+[Watch nine models play the same dive](media/nine-models.mp4) (62 s, sped up, a 12 MB download because GitHub can't play it in the page).
 
 ## Results: dive #130, 22 Nov 2026
 
@@ -41,9 +41,9 @@ What stood out:
 
 ![How many other players gave each answer](media/rarity.png)
 
-GPT-6 Luna never opened its results screen, so it has no percentile and is not in the rarity chart. Sonnet's second run has no answer counts, so the rarity chart shows one Sonnet run.
+GPT-6 Luna never opened its results screen, so it has no percentile and is not in the rarity chart. Sonnet's second run has no answer counts, so the rarity chart shows one Sonnet run. The "12 of 18" counts above include those three runs, whose answers come from their `timing.json`.
 
-Full tables: [averages](results/dive-130-averages.md), [round 1](results/2026-11-22-dive-130-round-1/RESULTS.md), [round 2](results/2026-11-22-dive-130-round-2/RESULTS.md). Every answer with its player count and points: [dive-130-answers.json](results/dive-130-answers.json).
+Full tables: [averages](results/dive-130-averages.md), [round 1](results/2026-11-22-dive-130-round-1/RESULTS.md), [round 2](results/2026-11-22-dive-130-round-2/RESULTS.md). Every answer with its player count and points: [dive-130-answers.json](results/dive-130-answers.json). For both Luna runs and Sonnet's second run the end screen never gave counts, so their answers are copied from each run's `timing.json` and the count and points are `null`.
 
 ## Same dive with each agent's own browser tool
 

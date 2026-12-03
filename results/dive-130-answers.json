@@ -73,7 +73,43 @@
    60
   ]
  },
- "2026-11-22/gpt-6-luna-high": {},
+ "2026-11-22/gpt-6-luna-high": {
+  "1": [
+   "Wiesmann",
+   null,
+   null
+  ],
+  "2": [
+   "The Books of Babel",
+   null,
+   null
+  ],
+  "3": [
+   "Pet relief area",
+   null,
+   null
+  ],
+  "4": [
+   "Chakram",
+   null,
+   null
+  ],
+  "5": [
+   "Mezeh",
+   null,
+   null
+  ],
+  "6": [
+   "Ehlers-Danlos syndrome",
+   null,
+   null
+  ],
+  "7": [
+   "Popping crease",
+   null,
+   null
+  ]
+ },
  "2026-11-22/gpt-6.1-terra-high": {
   "1": [
    "Koenigsegg",
@@ -370,7 +406,43 @@
    60
   ]
  },
- "2026-11-22-r2/gpt-6-luna-high": {},
+ "2026-11-22-r2/gpt-6-luna-high": {
+  "1": [
+   "Rimac",
+   null,
+   null
+  ],
+  "2": [
+   "The Rook Files",
+   null,
+   null
+  ],
+  "3": [
+   "Airport chapel",
+   null,
+   null
+  ],
+  "4": [
+   "Chakram",
+   null,
+   null
+  ],
+  "5": [
+   "Mezeh",
+   null,
+   null
+  ],
+  "6": [
+   "Ehlers-Danlos syndrome",
+   null,
+   null
+  ],
+  "7": [
+   "Crease",
+   null,
+   null
+  ]
+ },
  "2026-11-22-r2/gpt-6.1-terra-high": {
   "1": [
    "Koenigsegg",
@@ -556,5 +628,41 @@
    60
   ]
  },
- "2026-11-22-r2/sonnet-5-5-high": {}
+ "2026-11-22-r2/sonnet-5-5-high": {
+  "1": [
+   "Koenigsegg",
+   null,
+   null
+  ],
+  "2": [
+   "The Dark Tower",
+   null,
+   null
+  ],
+  "3": [
+   "Taxiway",
+   null,
+   null
+  ],
+  "4": [
+   "Atlatl",
+   null,
+   null
+  ],
+  "5": [
+   "Salata",
+   null,
+   null
+  ],
+  "6": [
+   "Sarcoidosis",
+   null,
+   null
+  ],
+  "7": [
+   "Popping crease",
+   null,
+   null
+  ]
+ }
 }

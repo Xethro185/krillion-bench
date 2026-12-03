@@ -16,7 +16,7 @@ The exact command lines are in `harness/krillion.py`.
 
 - The score and "better than X% of players" figure were read by hand off each run's end screen in its recording. They are in each round's `verified.json`, and a still of the end screen is in each run folder.
 - When a model never opened the results screen (GPT-6 Luna in all its runs), the score comes from the in-game counter and there is no percentile.
-- How many other players gave each answer, and the points for it, come from the game's end-of-dive summary (`results/dive-130-answers.json`). These counts are what the game showed when that run finished. They grow through the day as more people play.
+- How many other players gave each answer, and the points for it, come from the game's end-of-dive summary (`results/dive-130-answers.json`). These counts are what the game showed when that run finished. They grow through the day as more people play. Both Luna runs and Sonnet's second run have no counts, so their entries hold the answers from `timing.json` with `null` for count and points.
 
 ## Cost
 
